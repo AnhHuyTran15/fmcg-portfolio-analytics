@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.cursor/mcp.json
+
+# Keep chart exports; ignore OS/editor artifacts in visuals
+visuals/.DS_Store
+visuals/Thumbs.db

@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "mssql": {
+      "command": "C:\\Program Files\\nodejs\\node.exe",
+      "args": [
+        "D:\\Hospitality\\node_modules\\mssql-mcp\\dist\\src\\index.js"
+      ],
+      "env": {
+        "PATH": "C:\\Program Files\\nodejs;${env:PATH}",
+        "DB_SERVER": "your-server-host",
+        "DB_PORT": "1433",
+        "DB_DATABASE": "your-database",
+        "DB_USER": "your-username",
+        "DB_PASSWORD": "your-password",
+        "DB_ENCRYPT": "true",
+        "DB_TRUST_SERVER_CERTIFICATE": "true"
+      }
+    }
+  }
+}

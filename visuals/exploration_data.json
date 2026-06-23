@@ -1,0 +1,3951 @@
+{
+  "exported_at": "2026-06-23T16:43:13.843Z",
+  "waterfall": {
+    "gross_revenue": 4289241827.191166,
+    "total_cogs": 2681282977.736604,
+    "gross_profit": 1607958849.4545617,
+    "total_selling": 132468072.82978377,
+    "total_logistics": 343139346.1753083,
+    "net_profit": 1132351430.449942
+  },
+  "pareto_summary": {
+    "total_skus": 452,
+    "skus_for_80pct_profit": 242,
+    "burden_skus": 0
+  },
+  "pareto_top30": [
+    {
+      "product_name": "Puree - Passion Fruit",
+      "sku_profit": 6564778.224422402,
+      "cum_pct": 0.5797474218595153
+    },
+    {
+      "product_name": "Shrimp - 31/40",
+      "sku_profit": 6543368.495423995,
+      "cum_pct": 1.157604111882369
+    },
+    {
+      "product_name": "Tia Maria",
+      "sku_profit": 6509764.834736053,
+      "cum_pct": 1.7324932019371995
+    },
+    {
+      "product_name": "Zucchini - Yellow",
+      "sku_profit": 6489721.704065655,
+      "cum_pct": 2.305612246921973
+    },
+    {
+      "product_name": "Lettuce - Treviso",
+      "sku_profit": 6394561.533420117,
+      "cum_pct": 2.8703275253651404
+    },
+    {
+      "product_name": "Ice Cream Bar - Oreo Cone",
+      "sku_profit": 6347836.300308015,
+      "cum_pct": 3.430916414080206
+    },
+    {
+      "product_name": "Hot Chocolate - Individual",
+      "sku_profit": 6279049.795617597,
+      "cum_pct": 3.9854306423285033
+    },
+    {
+      "product_name": "Mushrooms - Black, Dried",
+      "sku_profit": 6190754.956617596,
+      "cum_pct": 4.5321473938725125
+    },
+    {
+      "product_name": "Wasabi Powder",
+      "sku_profit": 6158957.946470411,
+      "cum_pct": 5.076056094020804
+    },
+    {
+      "product_name": "Bread Foccacia Whole",
+      "sku_profit": 5998800.227128915,
+      "cum_pct": 5.60582097670795
+    },
+    {
+      "product_name": "Veal - Brisket, Provimi,bnls",
+      "sku_profit": 5932138.020275232,
+      "cum_pct": 6.129698799507053
+    },
+    {
+      "product_name": "Shrimp - Baby, Warm Water",
+      "sku_profit": 5894208.840024021,
+      "cum_pct": 6.650227027893039
+    },
+    {
+      "product_name": "Tea - Decaf Lipton",
+      "sku_profit": 5880682.0909999935,
+      "cum_pct": 7.169560684641609
+    },
+    {
+      "product_name": "Smoked Paprika",
+      "sku_profit": 5833806.47238719,
+      "cum_pct": 7.684754670846894
+    },
+    {
+      "product_name": "Cheese - Parmesan Cubes",
+      "sku_profit": 5735294.517849589,
+      "cum_pct": 8.191248888421299
+    },
+    {
+      "product_name": "Wine - White Cab Sauv.on",
+      "sku_profit": 5728163.7111192215,
+      "cum_pct": 8.69711337157416
+    },
+    {
+      "product_name": "Barramundi",
+      "sku_profit": 5663604.616723184,
+      "cum_pct": 9.197276524498616
+    },
+    {
+      "product_name": "Lambcasing",
+      "sku_profit": 5638656.641732027,
+      "cum_pct": 9.695236476692246
+    },
+    {
+      "product_name": "Beets - Candy Cane, Organic",
+      "sku_profit": 5590202.182190371,
+      "cum_pct": 10.18891732804857
+    },
+    {
+      "product_name": "Snapple Lemon Tea",
+      "sku_profit": 5538982.817247942,
+      "cum_pct": 10.678074904777857
+    },
+    {
+      "product_name": "Pasta - Detalini, White, Fresh",
+      "sku_profit": 5509404.337527978,
+      "cum_pct": 11.164620352540412
+    },
+    {
+      "product_name": "Chips Potato All Dressed - 43g",
+      "sku_profit": 5505050.236987982,
+      "cum_pct": 11.650781281820198
+    },
+    {
+      "product_name": "Creme De Banane - Marie",
+      "sku_profit": 5432512.595953604,
+      "cum_pct": 12.130536281007629
+    },
+    {
+      "product_name": "Browning Caramel Glace",
+      "sku_profit": 5387785.698884689,
+      "cum_pct": 12.606341367132195
+    },
+    {
+      "product_name": "Cheese - Brie,danish",
+      "sku_profit": 5383696.675635229,
+      "cum_pct": 13.08178534422828
+    },
+    {
+      "product_name": "Sage - Ground",
+      "sku_profit": 5360726.390214429,
+      "cum_pct": 13.555200773931473
+    },
+    {
+      "product_name": "Smirnoff Green Apple Twist",
+      "sku_profit": 5357069.5608079955,
+      "cum_pct": 14.028293262425063
+    },
+    {
+      "product_name": "Bread - Raisin Walnut Oval",
+      "sku_profit": 5344633.3587167915,
+      "cum_pct": 14.500287487450544
+    },
+    {
+      "product_name": "Tahini Paste",
+      "sku_profit": 5311673.52869451,
+      "cum_pct": 14.969370970356932
+    },
+    {
+      "product_name": "Soupcontfoam16oz 116con",
+      "sku_profit": 5299013.576793615,
+      "cum_pct": 15.437336430045399
+    }
+  ],
+  "cities_top20": [
+    {
+      "city_name": "Tucson",
+      "city_revenue": 48349710.01006,
+      "city_profit": 12774511.792515198,
+      "net_margin_pct": 26.421072204687967
+    },
+    {
+      "city_name": "Jackson",
+      "city_revenue": 47920475.50641001,
+      "city_profit": 12621888.556407198,
+      "net_margin_pct": 26.339238964185256
+    },
+    {
+      "city_name": "Sacramento",
+      "city_revenue": 47693354.13850999,
+      "city_profit": 12578972.127439197,
+      "net_margin_pct": 26.374685435013905
+    },
+    {
+      "city_name": "Fort Wayne",
+      "city_revenue": 47241147.600849986,
+      "city_profit": 12511470.114431992,
+      "net_margin_pct": 26.48426371887477
+    },
+    {
+      "city_name": "Indianapolis",
+      "city_revenue": 46920448.890370026,
+      "city_profit": 12359511.877010398,
+      "net_margin_pct": 26.3414186549845
+    },
+    {
+      "city_name": "Columbus",
+      "city_revenue": 46864081.323789984,
+      "city_profit": 12330565.6666768,
+      "net_margin_pct": 26.311335501240983
+    },
+    {
+      "city_name": "Charlotte",
+      "city_revenue": 46645216.22857999,
+      "city_profit": 12311832.068773597,
+      "net_margin_pct": 26.39462964099203
+    },
+    {
+      "city_name": "San Antonio",
+      "city_revenue": 46625428.83410004,
+      "city_profit": 12294794.043671997,
+      "net_margin_pct": 26.369288929049077
+    },
+    {
+      "city_name": "Phoenix",
+      "city_revenue": 46362610.774179995,
+      "city_profit": 12250343.53542561,
+      "net_margin_pct": 26.42289407534401
+    },
+    {
+      "city_name": "Yonkers",
+      "city_revenue": 46305223.712000005,
+      "city_profit": 12252570.396539994,
+      "net_margin_pct": 26.46044963036155
+    },
+    {
+      "city_name": "Rochester",
+      "city_revenue": 46264483.670719996,
+      "city_profit": 12212762.192082401,
+      "net_margin_pct": 26.397705589896493
+    },
+    {
+      "city_name": "Newark",
+      "city_revenue": 46110231.077160016,
+      "city_profit": 12179666.519847196,
+      "net_margin_pct": 26.414238739046798
+    },
+    {
+      "city_name": "Colorado",
+      "city_revenue": 45989489.67848004,
+      "city_profit": 12123537.180181598,
+      "net_margin_pct": 26.36153883189226
+    },
+    {
+      "city_name": "Greensboro",
+      "city_revenue": 45985257.37019001,
+      "city_profit": 12181752.702764802,
+      "net_margin_pct": 26.490561104615313
+    },
+    {
+      "city_name": "New York",
+      "city_revenue": 45980479.657299995,
+      "city_profit": 12162298.805116013,
+      "net_margin_pct": 26.45100463449622
+    },
+    {
+      "city_name": "Albuquerque",
+      "city_revenue": 45969829.70099999,
+      "city_profit": 12166773.153219994,
+      "net_margin_pct": 26.46686583865097
+    },
+    {
+      "city_name": "Honolulu",
+      "city_revenue": 45884772.14727001,
+      "city_profit": 12087450.896858394,
+      "net_margin_pct": 26.34305529089907
+    },
+    {
+      "city_name": "Las Vegas",
+      "city_revenue": 45865413.08610001,
+      "city_profit": 12119390.854411991,
+      "net_margin_pct": 26.423812714083887
+    },
+    {
+      "city_name": "Arlington",
+      "city_revenue": 45828336.21908002,
+      "city_profit": 12157300.7628336,
+      "net_margin_pct": 26.527912129989282
+    },
+    {
+      "city_name": "St. Petersburg",
+      "city_revenue": 45823466.35512999,
+      "city_profit": 12121378.623049598,
+      "net_margin_pct": 26.452338915413797
+    }
+  ],
+  "cohort": [
+    {
+      "cohort_month": "2018-01-01T00:00:00.000Z",
+      "months_since": 0,
+      "cohort_size": 98759,
+      "active": 98759,
+      "return_rate_pct": 100
+    },
+    {
+      "cohort_month": "2018-01-01T00:00:00.000Z",
+      "months_since": 1,
+      "cohort_size": 98759,
+      "active": 98759,
+      "return_rate_pct": 100
+    },
+    {
+      "cohort_month": "2018-01-01T00:00:00.000Z",
+      "months_since": 2,
+      "cohort_size": 98759,
+      "active": 98759,
+      "return_rate_pct": 100
+    },
+    {
+      "cohort_month": "2018-01-01T00:00:00.000Z",
+      "months_since": 3,
+      "cohort_size": 98759,
+      "active": 98759,
+      "return_rate_pct": 100
+    },
+    {
+      "cohort_month": "2018-01-01T00:00:00.000Z",
+      "months_since": 4,
+      "cohort_size": 98759,
+      "active": 97866,
+      "return_rate_pct": 99.095778612582
+    }
+  ],
+  "bcg_counts": {
+    "Dog": 121,
+    "Cash Cow": 117,
+    "Star": 114,
+    "Question Mark": 100
+  },
+  "bcg_skus": [
+    {
+      "product_name": "Tofu - Firm",
+      "sku_units": 192183,
+      "sku_profit": 3414882.031852807,
+      "rel_share": 0.9988286974059285,
+      "growth_pct": -71.41444322868445,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Cheese - Wine",
+      "sku_units": 192478,
+      "sku_profit": 2620858.092851193,
+      "rel_share": 1.0004903396164955,
+      "growth_pct": -71.98984706610072,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Otomegusa Dashi Konbu",
+      "sku_units": 192507,
+      "sku_profit": 3366474.520144811,
+      "rel_share": 1.000512615848036,
+      "growth_pct": -69.14107699154428,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Towels - Paper / Kraft",
+      "sku_units": 195913,
+      "sku_profit": 5219914.243872005,
+      "rel_share": 1.0180864383775348,
+      "growth_pct": -70.01052111738561,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Bread Crumbs - Japanese Style",
+      "sku_units": 193541,
+      "sku_profit": 1603.991780799996,
+      "rel_share": 1.0060157567083832,
+      "growth_pct": -67.99502973284814,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Beef - Chuck, Boneless",
+      "sku_units": 195603,
+      "sku_profit": 2653298.9509511986,
+      "rel_share": 1.0153724411758671,
+      "growth_pct": -71.96927193474602,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Fondant - Icing",
+      "sku_units": 191925,
+      "sku_profit": 2738602.6562855784,
+      "rel_share": 0.9943775430665717,
+      "growth_pct": -70.34725871431074,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Sea Bass - Whole",
+      "sku_units": 193930,
+      "sku_profit": 2613832.944918395,
+      "rel_share": 1.0047655955550359,
+      "growth_pct": -69.39172217975319,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Olive - Spread Tapenade",
+      "sku_units": 192107,
+      "sku_profit": 2113801.349696799,
+      "rel_share": 0.9984337041911132,
+      "growth_pct": -71.55011907339251,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Hinge W Undercut",
+      "sku_units": 193048,
+      "sku_profit": 2883137.688294404,
+      "rel_share": 1.0046051166266428,
+      "growth_pct": -68.8268643698212,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Rambutan",
+      "sku_units": 194779,
+      "sku_profit": 4096856.749776014,
+      "rel_share": 1.011140216842633,
+      "growth_pct": -71.64670153534671,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Chef Hat 20cm",
+      "sku_units": 193306,
+      "sku_profit": 277367.0099199994,
+      "rel_share": 1.0063183916064153,
+      "growth_pct": -73.42742192988058,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Garlic",
+      "sku_units": 190004,
+      "sku_profit": 1301637.435024004,
+      "rel_share": 0.9876306200630338,
+      "growth_pct": -72.52294274618706,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Lettuce - Treviso",
+      "sku_units": 193861,
+      "sku_profit": 6394561.533420081,
+      "rel_share": 1.0088358984001782,
+      "growth_pct": -72.09022038567493,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Pepper - Paprika, Hungarian",
+      "sku_units": 194685,
+      "sku_profit": 1492434.4092407979,
+      "rel_share": 1.0136907683856613,
+      "growth_pct": -70.98900626986172,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Beef - Tenderlion, Center Cut",
+      "sku_units": 193519,
+      "sku_profit": 874789.2843936004,
+      "rel_share": 1.0040698452690902,
+      "growth_pct": -70.6500010983459,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Squid - Tubes / Tenticles 10/20",
+      "sku_units": 191525,
+      "sku_profit": 2214469.9058455937,
+      "rel_share": 0.9937240121908573,
+      "growth_pct": -71.53939762701552,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Turkey - Whole, Fresh",
+      "sku_units": 193375,
+      "sku_profit": 1257492.031938403,
+      "rel_share": 1.0038517470155621,
+      "growth_pct": -70.87321486972638,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Salmon - Atlantic, Skin On",
+      "sku_units": 192826,
+      "sku_profit": 224847.74097120046,
+      "rel_share": 1.0034498478028728,
+      "growth_pct": -70.70537874557975,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Chocolate - Feathers",
+      "sku_units": 193877,
+      "sku_profit": 3013748.3799023964,
+      "rel_share": 1.0089191610181074,
+      "growth_pct": -70.76635433680049,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Tia Maria",
+      "sku_units": 194227,
+      "sku_profit": 6509764.834736048,
+      "rel_share": 1.00827466460293,
+      "growth_pct": -70.80732242281087,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Yogurt - Blueberry, 175 Gr",
+      "sku_units": 189621,
+      "sku_profit": 930586.5490943973,
+      "rel_share": 0.985389272440249,
+      "growth_pct": -69.16389443335551,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Juice - Happy Planet",
+      "sku_units": 189701,
+      "sku_profit": 961464.0717231976,
+      "rel_share": 0.9859290505747232,
+      "growth_pct": -70.67870875435929,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Cake - Mini Cheesecake",
+      "sku_units": 192221,
+      "sku_profit": 1976258.0761680105,
+      "rel_share": 0.9959111408404298,
+      "growth_pct": -69.46062853107344,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Beans - Kidney White",
+      "sku_units": 195057,
+      "sku_profit": 3101197.3118111975,
+      "rel_share": 1.013765677660918,
+      "growth_pct": -71.7759748534534,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Lambcasing",
+      "sku_units": 190481,
+      "sku_profit": 5638656.641732013,
+      "rel_share": 0.9868960728454533,
+      "growth_pct": -71.287973230103,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Wine - Red, Colio Cabernet",
+      "sku_units": 193441,
+      "sku_profit": 2123349.403368002,
+      "rel_share": 1.0053668745669504,
+      "growth_pct": -68.83921945256908,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Ecolab - Lime - A - Way 4/4 L",
+      "sku_units": 193250,
+      "sku_profit": 1423344.3699040005,
+      "rel_share": 1.0042478253942237,
+      "growth_pct": -71.9408646179044,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Dried Figs",
+      "sku_units": 196196,
+      "sku_profit": 3577880.564966456,
+      "rel_share": 1.0184506958939301,
+      "growth_pct": -69.47631963279784,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Wasabi Powder",
+      "sku_units": 190912,
+      "sku_profit": 6158957.9464704115,
+      "rel_share": 0.9940454168222688,
+      "growth_pct": -71.07877157976924,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Whmis - Spray Bottle Trigger",
+      "sku_units": 193863,
+      "sku_profit": 4672318.215916788,
+      "rel_share": 1.0044184636264937,
+      "growth_pct": -71.91713113892102,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Wine - White, Colubia Cresh",
+      "sku_units": 193438,
+      "sku_profit": 3205730.4999343953,
+      "rel_share": 1.0052247909371688,
+      "growth_pct": -71.07194985833262,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Wine - Prosecco Valdobiaddene",
+      "sku_units": 190171,
+      "sku_profit": 71145.68686240006,
+      "rel_share": 0.9852899400417506,
+      "growth_pct": -73.9913651927944,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Hot Chocolate - Individual",
+      "sku_units": 190818,
+      "sku_profit": 6279049.795617608,
+      "rel_share": 0.9917344113766798,
+      "growth_pct": -71.36818969525339,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Milk - 1%",
+      "sku_units": 192432,
+      "sku_profit": 1618495.6761792023,
+      "rel_share": 1.0019597911600255,
+      "growth_pct": -71.4429912162017,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Beef - Striploin Aa",
+      "sku_units": 191257,
+      "sku_profit": 111695.44660000123,
+      "rel_share": 0.9958417715239306,
+      "growth_pct": -71.60027008777853,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Pomello",
+      "sku_units": 190801,
+      "sku_profit": 2893958.5814239904,
+      "rel_share": 0.9929119227211888,
+      "growth_pct": -69.68077911537941,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Oil - Shortening - All - Purpose",
+      "sku_units": 191948,
+      "sku_profit": 1690387.6009087958,
+      "rel_share": 0.9959187400705426,
+      "growth_pct": -71.03611014894355,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Bread Fig And Almond",
+      "sku_units": 191510,
+      "sku_profit": 41567.080732800016,
+      "rel_share": 0.9936461849610811,
+      "growth_pct": -70.9359499209392,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Thyme - Lemon, Fresh",
+      "sku_units": 196463,
+      "sku_profit": 3162334.9898935924,
+      "rel_share": 1.0178892548833547,
+      "growth_pct": -71.94209499024072,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Salmon Steak - Cohoe 8 Oz",
+      "sku_units": 192109,
+      "sku_profit": 259443.91862400202,
+      "rel_share": 1.0002779866132523,
+      "growth_pct": -67.87421439320174,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Orange - Canned, Mandarin",
+      "sku_units": 192151,
+      "sku_profit": 2772535.4151039924,
+      "rel_share": 0.997453157387075,
+      "growth_pct": -70.34156092473492,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Fond - Neutral",
+      "sku_units": 190006,
+      "sku_profit": 3676698.9465776137,
+      "rel_share": 0.9862728620790762,
+      "growth_pct": -71.58691364376983,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Blackberries",
+      "sku_units": 190009,
+      "sku_profit": 3353654.3682504105,
+      "rel_share": 0.9887904231336857,
+      "growth_pct": -70.88118422776299,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Olives - Stuffed",
+      "sku_units": 193799,
+      "sku_profit": 2136719.2890703944,
+      "rel_share": 1.0060528233735948,
+      "growth_pct": -70.40732791999469,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Pork - Belly Fresh",
+      "sku_units": 193834,
+      "sku_profit": 3032124.4049023967,
+      "rel_share": 1.0086953927324223,
+      "growth_pct": -69.79649274734791,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Turkey - Oven Roast Breast",
+      "sku_units": 190785,
+      "sku_profit": 1201826.0651232065,
+      "rel_share": 0.9931944913382407,
+      "growth_pct": -70.6038029578561,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Sage - Ground",
+      "sku_units": 192008,
+      "sku_profit": 5360726.390214384,
+      "rel_share": 0.9980473047781258,
+      "growth_pct": -71.82532789021107,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Tilapia - Fillets",
+      "sku_units": 191380,
+      "sku_profit": 313994.72301439935,
+      "rel_share": 0.9964822110262623,
+      "growth_pct": -71.0897712559344,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Cookies Cereal Nut",
+      "sku_units": 195573,
+      "sku_profit": 4497286.792319966,
+      "rel_share": 1.017744998518619,
+      "growth_pct": -70.88272089226267,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Beets - Candy Cane, Organic",
+      "sku_units": 192046,
+      "sku_profit": 5590202.1821903875,
+      "rel_share": 0.9982448267437811,
+      "growth_pct": -69.1480100890605,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Papayas",
+      "sku_units": 191124,
+      "sku_profit": 3121593.8068895983,
+      "rel_share": 0.995149263769377,
+      "growth_pct": -72.49984004094952,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Ice Cream Bar - Drumstick",
+      "sku_units": 193405,
+      "sku_profit": 1162992.325364,
+      "rel_share": 1.003478358322792,
+      "growth_pct": -69.53068433639774,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Rum - Coconut, Malibu",
+      "sku_units": 192375,
+      "sku_profit": 1842721.552528801,
+      "rel_share": 0.999700778319347,
+      "growth_pct": -69.36721102490274,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Spinach - Baby",
+      "sku_units": 191470,
+      "sku_profit": 1176242.7452143978,
+      "rel_share": 0.9949978324876173,
+      "growth_pct": -70.93511979688934,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Table Cloth 54x72 White",
+      "sku_units": 195959,
+      "sku_profit": 2440997.185168,
+      "rel_share": 1.0152779938089478,
+      "growth_pct": -69.89454121104724,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Wine - Pinot Noir Latour",
+      "sku_units": 191006,
+      "sku_profit": 132542.09440479922,
+      "rel_share": 0.9925865983816254,
+      "growth_pct": -70.9409083869826,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Fuji Apples",
+      "sku_units": 190909,
+      "sku_profit": 3714248.2242008047,
+      "rel_share": 0.9905279072880531,
+      "growth_pct": -71.8874013344381,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Pate - Cognac",
+      "sku_units": 192414,
+      "sku_profit": 4636747.7566367965,
+      "rel_share": 0.9987721781632336,
+      "growth_pct": -73.27315034256905,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Doilies - 5, Paper",
+      "sku_units": 193207,
+      "sku_profit": 2840373.1679303674,
+      "rel_share": 1.0029348386388028,
+      "growth_pct": -73.77070199807672,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Appetizer - Sausage Rolls",
+      "sku_units": 194108,
+      "sku_profit": 1718113.309344005,
+      "rel_share": 1.0076119170552864,
+      "growth_pct": -72.54178201579002,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Flavouring - Orange",
+      "sku_units": 195313,
+      "sku_profit": 4646326.613120019,
+      "rel_share": 1.011931020288974,
+      "growth_pct": -71.20774373141568,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Beer - Rickards Red",
+      "sku_units": 193548,
+      "sku_profit": 3278231.78522878,
+      "rel_share": 1.0027864254549892,
+      "growth_pct": -69.34152877621337,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Beef - Prime Rib Aaa",
+      "sku_units": 191423,
+      "sku_profit": 1413384.529324001,
+      "rel_share": 0.9967061045108172,
+      "growth_pct": -69.89673470286458,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Gloves - Goldtouch Disposable",
+      "sku_units": 190831,
+      "sku_profit": 1411859.7898328006,
+      "rel_share": 0.9906452888673651,
+      "growth_pct": -69.02115376330188,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Bananas",
+      "sku_units": 191762,
+      "sku_profit": 4953184.964571207,
+      "rel_share": 0.996515247054319,
+      "growth_pct": -71.69465248815425,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Chicken - Soup Base",
+      "sku_units": 191868,
+      "sku_profit": 4418164.764345581,
+      "rel_share": 0.9970660893285327,
+      "growth_pct": -70.36571354245702,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Wine - Ej Gallo Sierra Valley",
+      "sku_units": 194762,
+      "sku_profit": 3457728.9138143957,
+      "rel_share": 1.01236244934168,
+      "growth_pct": -72.90151468059095,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Bar - Granola Trail Mix Fruit Nut",
+      "sku_units": 191435,
+      "sku_profit": 4108704.175568803,
+      "rel_share": 0.9932570488122008,
+      "growth_pct": -72.18724914445055,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Pasta - Orecchiette",
+      "sku_units": 191608,
+      "sku_profit": 5170929.365913583,
+      "rel_share": 0.9958402618991021,
+      "growth_pct": -72.18588492633656,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Wiberg Super Cure",
+      "sku_units": 192434,
+      "sku_profit": 384174.4920240004,
+      "rel_share": 0.998875993080876,
+      "growth_pct": -69.93972769057324,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Cake - Box Window 10x10x2.5",
+      "sku_units": 189714,
+      "sku_profit": 648349.1186255966,
+      "rel_share": 0.9878076402060629,
+      "growth_pct": -69.56502693941916,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Wine - Ruffino Chianti",
+      "sku_units": 191949,
+      "sku_profit": 217877.41220400084,
+      "rel_share": 0.9974870159720356,
+      "growth_pct": -69.62014250120208,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Wine - Magnotta - Cab Sauv",
+      "sku_units": 193479,
+      "sku_profit": 5279258.752800018,
+      "rel_share": 1.007219000391181,
+      "growth_pct": -69.88263377760096,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Chocolate - Compound Coating",
+      "sku_units": 192577,
+      "sku_profit": 797927.6112024039,
+      "rel_share": 1.0008764253879974,
+      "growth_pct": -71.45254482114028,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Table Cloth 81x81 White",
+      "sku_units": 193226,
+      "sku_profit": 4480470.420588794,
+      "rel_share": 1.0041231063887415,
+      "growth_pct": -70.91857991798786,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Tomatoes Tear Drop",
+      "sku_units": 191788,
+      "sku_profit": 411053.81464639935,
+      "rel_share": 0.99690375655591,
+      "growth_pct": -69.97726875327854,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Mushroom - Porcini, Dry",
+      "sku_units": 192360,
+      "sku_profit": 651476.8080575976,
+      "rel_share": 0.9984918778855988,
+      "growth_pct": -72.36240510697033,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Wine - White, Schroder And Schyl",
+      "sku_units": 193835,
+      "sku_profit": 2984990.099973564,
+      "rel_share": 1.0061482280617335,
+      "growth_pct": -70.03471626950112,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Ocean Spray - Ruby Red",
+      "sku_units": 194151,
+      "sku_profit": 1608492.1124183952,
+      "rel_share": 1.0078351294547414,
+      "growth_pct": -72.9574345761557,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Arizona - Green Tea",
+      "sku_units": 194984,
+      "sku_profit": 2483231.4813312045,
+      "rel_share": 1.0116709713772203,
+      "growth_pct": -72.27112863689652,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Pastry - Choclate Baked",
+      "sku_units": 193956,
+      "sku_profit": 3925419.7093824153,
+      "rel_share": 1.009702181838194,
+      "growth_pct": -70.42926641092131,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Soup - Campbells, Lentil",
+      "sku_units": 191031,
+      "sku_profit": 3865090.6131599937,
+      "rel_share": 0.9911609020902318,
+      "growth_pct": -70.83232278690332,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Ice - Clear, 300 Lb For Carving",
+      "sku_units": 189096,
+      "sku_profit": 1668208.9759680075,
+      "rel_share": 0.982661044195323,
+      "growth_pct": -72.54889332560485,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Soup Knorr Chili With Beans",
+      "sku_units": 191820,
+      "sku_profit": 4443310.068796741,
+      "rel_share": 0.9970700908427778,
+      "growth_pct": -70.7312779208204,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Eggplant - Asian",
+      "sku_units": 193938,
+      "sku_profit": 4346161.233859235,
+      "rel_share": 1.007823103551384,
+      "growth_pct": -70.58022221276234,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Salmon - Sockeye Raw",
+      "sku_units": 191245,
+      "sku_profit": 2930944.8562400015,
+      "rel_share": 0.9939536495704449,
+      "growth_pct": -69.12863972186007,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Apricots - Halves",
+      "sku_units": 194286,
+      "sku_profit": 17423.835768000023,
+      "rel_share": 1.0085359125693087,
+      "growth_pct": -71.88638180687572,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Scallops - Live In Shell",
+      "sku_units": 191871,
+      "sku_profit": 2920586.8664184036,
+      "rel_share": 0.9984801102952144,
+      "growth_pct": -70.20492154677184,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Wine - Toasted Head",
+      "sku_units": 193600,
+      "sku_profit": 2639084.735264006,
+      "rel_share": 1.0080413630195653,
+      "growth_pct": -70.84409347988475,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Lettuce - Spring Mix",
+      "sku_units": 190741,
+      "sku_profit": 3118677.9028192046,
+      "rel_share": 0.993155049709271,
+      "growth_pct": -74.74648068118609,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Napkin White - Starched",
+      "sku_units": 192307,
+      "sku_profit": 1009593.0795016033,
+      "rel_share": 0.998262951208353,
+      "growth_pct": -71.97825086053803,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Pears - Bosc",
+      "sku_units": 194625,
+      "sku_profit": 921760.9775136001,
+      "rel_share": 1.0115204530714414,
+      "growth_pct": -70.73967339097022,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Cheese - Cheddarsliced",
+      "sku_units": 192431,
+      "sku_profit": 3186882.747783202,
+      "rel_share": 0.9969991662880993,
+      "growth_pct": -73.00335534611358,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Rice - Long Grain",
+      "sku_units": 193599,
+      "sku_profit": 4578813.84975118,
+      "rel_share": 1.0049697051640654,
+      "growth_pct": -69.70503005925349,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Sauerkraut",
+      "sku_units": 193405,
+      "sku_profit": 2992625.781364004,
+      "rel_share": 1.0050533023046306,
+      "growth_pct": -70.49890124235765,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Cheese - Cottage Cheese",
+      "sku_units": 191059,
+      "sku_profit": 1335019.4370312144,
+      "rel_share": 0.9928620195187323,
+      "growth_pct": -72.18449286583343,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Thermometer Digital",
+      "sku_units": 191732,
+      "sku_profit": 1152368.4287999987,
+      "rel_share": 0.9933775958694278,
+      "growth_pct": -72.8856198699499,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Guinea Fowl",
+      "sku_units": 191030,
+      "sku_profit": 4017422.587755205,
+      "rel_share": 0.991634062043148,
+      "growth_pct": -71.54911293812202,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Coffee - Hazelnut Cream",
+      "sku_units": 189036,
+      "sku_profit": 658078.0987487999,
+      "rel_share": 0.9812378385734147,
+      "growth_pct": -71.03092554303119,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Milk Powder",
+      "sku_units": 191323,
+      "sku_profit": 840676.9467336005,
+      "rel_share": 0.9959952284839282,
+      "growth_pct": -70.90629667308816,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Assorted Desserts",
+      "sku_units": 193080,
+      "sku_profit": 2070059.2060416029,
+      "rel_share": 1.0023203377570251,
+      "growth_pct": -71.66222568835164,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Coffee Decaf Colombian",
+      "sku_units": 191741,
+      "sku_profit": 1690979.2958816001,
+      "rel_share": 0.9983618749314795,
+      "growth_pct": -71.70242892931054,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Wine - Cahors Ac 2000, Clos",
+      "sku_units": 191032,
+      "sku_profit": 3860118.138124792,
+      "rel_share": 0.9916444440152157,
+      "growth_pct": -72.09837917698691,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Spice - Peppercorn Melange",
+      "sku_units": 189231,
+      "sku_profit": 402826.56016800023,
+      "rel_share": 0.9818216345171028,
+      "growth_pct": -69.29791854012677,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Cod - Black Whole Fillet",
+      "sku_units": 193196,
+      "sku_profit": 4815689.263628817,
+      "rel_share": 1.0039672076318886,
+      "growth_pct": -72.11072664359861,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Coconut - Shredded, Sweet",
+      "sku_units": 192517,
+      "sku_profit": 3239232.0972568016,
+      "rel_share": 1.0018418384941121,
+      "growth_pct": -69.85069375728389,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Beef - Texas Style Burger",
+      "sku_units": 194190,
+      "sku_profit": 3223731.468177616,
+      "rel_share": 1.009259636644538,
+      "growth_pct": -70.2470116101895,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Bread - Calabrese Baguette",
+      "sku_units": 195509,
+      "sku_profit": 4681073.658287994,
+      "rel_share": 1.0143949244193828,
+      "growth_pct": -69.63472830031007,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Tuna - Salad Premix",
+      "sku_units": 191800,
+      "sku_profit": 4497656.039852794,
+      "rel_share": 0.9969661319134854,
+      "growth_pct": -72.72906016515927,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Beer - Sleemans Cream Ale",
+      "sku_units": 195526,
+      "sku_profit": 1349616.9148864003,
+      "rel_share": 1.0149727352512619,
+      "growth_pct": -68.20304791141322,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Pernod",
+      "sku_units": 191405,
+      "sku_profit": 3439115.7219304014,
+      "rel_share": 0.9935347155681693,
+      "growth_pct": -71.62182868900904,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Bread - Roll, Canadian Dinner",
+      "sku_units": 191936,
+      "sku_profit": 3171361.1380032105,
+      "rel_share": 0.9975449694577787,
+      "growth_pct": -72.10660278484802,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Soup - Campbells, Cream Of",
+      "sku_units": 191191,
+      "sku_profit": 351485.17858160165,
+      "rel_share": 0.9925141272845628,
+      "growth_pct": -72.40970094506538,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Watercress",
+      "sku_units": 190172,
+      "sku_profit": 1966112.5193728039,
+      "rel_share": 0.9883769690507498,
+      "growth_pct": -71.6525908331134,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Scallops 60/80 Iqf",
+      "sku_units": 191384,
+      "sku_profit": 1624530.917068799,
+      "rel_share": 0.9934716710991249,
+      "growth_pct": -70.99038773085647,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Snapple - Iced Tea Peach",
+      "sku_units": 188968,
+      "sku_profit": 3184507.7426432017,
+      "rel_share": 0.9809740500583671,
+      "growth_pct": -71.39827231955461,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Tea - English Breakfast",
+      "sku_units": 192586,
+      "sku_profit": 1090741.882761601,
+      "rel_share": 1.0009232009002782,
+      "growth_pct": -69.68526529531208,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Flour - Pastry",
+      "sku_units": 192994,
+      "sku_profit": 1914194.4864144062,
+      "rel_share": 1.0030436907903393,
+      "growth_pct": -70.01652102082518,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Pork - Back, Short Cut, Boneless",
+      "sku_units": 193284,
+      "sku_profit": 1504104.3639359984,
+      "rel_share": 1.0032881270806824,
+      "growth_pct": -71.53872589028738,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Flour - Whole Wheat",
+      "sku_units": 189516,
+      "sku_profit": 3417614.0168735986,
+      "rel_share": 0.9862248937187374,
+      "growth_pct": -70.51256809083154,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Cheese - Mozzarella",
+      "sku_units": 193615,
+      "sku_profit": 3268988.4934136253,
+      "rel_share": 1.005097639293694,
+      "growth_pct": -70.88380055638775,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Knife Plastic - White",
+      "sku_units": 191419,
+      "sku_profit": 3638988.5904479967,
+      "rel_share": 0.9936533556103091,
+      "growth_pct": -68.22924743569861,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Foam Cup 6 Oz",
+      "sku_units": 193076,
+      "sku_profit": 3332593.8291808073,
+      "rel_share": 1.0034698676800085,
+      "growth_pct": -69.98414222857525,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Sauce - Gravy, Au Jus, Mix",
+      "sku_units": 193339,
+      "sku_profit": 2556588.6596199954,
+      "rel_share": 1.00170358108088,
+      "growth_pct": -74.04349196344154,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Veal - Eye Of Round",
+      "sku_units": 193581,
+      "sku_profit": 4452589.72069919,
+      "rel_share": 1.0059679083448343,
+      "growth_pct": -70.79112293956044,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Garlic - Elephant",
+      "sku_units": 192265,
+      "sku_profit": 2831737.9905191986,
+      "rel_share": 0.998044929794932,
+      "growth_pct": -69.9462697084471,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Halibut - Steaks",
+      "sku_units": 193244,
+      "sku_profit": 4206944.095743986,
+      "rel_share": 1.0031716974804152,
+      "growth_pct": -71.0473590347652,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Smirnoff Green Apple Twist",
+      "sku_units": 192281,
+      "sku_profit": 5357069.560807994,
+      "rel_share": 0.9994663441629661,
+      "growth_pct": -70.363644319972,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Hickory Smoke, Liquid",
+      "sku_units": 193591,
+      "sku_profit": 680509.5148719997,
+      "rel_share": 1.0048816860664949,
+      "growth_pct": -72.181925112723,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Chocolate - Dark",
+      "sku_units": 192933,
+      "sku_profit": 1095834.511387202,
+      "rel_share": 1.0040066665602754,
+      "growth_pct": -70.72291982006949,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Beef - Top Sirloin - Aaa",
+      "sku_units": 193117,
+      "sku_profit": 103176.56974320005,
+      "rel_share": 1.0024676498957579,
+      "growth_pct": -69.28009838801773,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Extract - Lemon",
+      "sku_units": 194772,
+      "sku_profit": 3620744.6080895956,
+      "rel_share": 1.0110119569532847,
+      "growth_pct": -70.55319878304837,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Nantuket Peach Orange",
+      "sku_units": 192802,
+      "sku_profit": 1483061.9103744077,
+      "rel_share": 1.0003497036857938,
+      "growth_pct": -72.69909139497595,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Muffin - Carrot Individual Wrap",
+      "sku_units": 195037,
+      "sku_profit": 778991.1805999986,
+      "rel_share": 1.011945960922429,
+      "growth_pct": -70.67031820552947,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Flour - Teff",
+      "sku_units": 193510,
+      "sku_profit": 643184.5461039986,
+      "rel_share": 1.0040231489312246,
+      "growth_pct": -71.70778318276581,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Chicken - Wieners",
+      "sku_units": 192636,
+      "sku_profit": 1409213.001887995,
+      "rel_share": 1.0011830648573934,
+      "growth_pct": -69.58606148041284,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Wine - Crozes Hermitage E.",
+      "sku_units": 191858,
+      "sku_profit": 3786390.9175984026,
+      "rel_share": 0.9959321984791619,
+      "growth_pct": -71.26910035668678,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Veal - Inside",
+      "sku_units": 191712,
+      "sku_profit": 1149765.4316544011,
+      "rel_share": 0.9946942583220657,
+      "growth_pct": -72.69223273640675,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Sausage - Breakfast",
+      "sku_units": 192256,
+      "sku_profit": 430267.9086080002,
+      "rel_share": 1.0004836170391396,
+      "growth_pct": -68.67912827781714,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Wine - Vidal Icewine Magnotta",
+      "sku_units": 193394,
+      "sku_profit": 252653.2780960002,
+      "rel_share": 1.006405670739365,
+      "growth_pct": -70.68902583041677,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "French Pastry - Mini Chocolate",
+      "sku_units": 194717,
+      "sku_profit": 2178187.591805599,
+      "rel_share": 1.010818361337449,
+      "growth_pct": -68.87119417390541,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Tea - Jasmin Green",
+      "sku_units": 194866,
+      "sku_profit": 2484107.9783439985,
+      "rel_share": 1.0129030357740003,
+      "growth_pct": -71.12751162493068,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Banana - Leaves",
+      "sku_units": 190441,
+      "sku_profit": 4793748.679128006,
+      "rel_share": 0.988620713915401,
+      "growth_pct": -72.06629834254143,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Longos - Grilled Chicken With",
+      "sku_units": 192436,
+      "sku_profit": 641644.1249183991,
+      "rel_share": 1.0019806184609146,
+      "growth_pct": -71.07418423207898,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Snapple Lemon Tea",
+      "sku_units": 194014,
+      "sku_profit": 5538982.817247953,
+      "rel_share": 1.010004120043491,
+      "growth_pct": -71.2786647004766,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Pork - Loin, Bone - In",
+      "sku_units": 192501,
+      "sku_profit": 2438824.9663151973,
+      "rel_share": 0.9973618414373224,
+      "growth_pct": -70.27081288480414,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Wanton Wrap",
+      "sku_units": 193655,
+      "sku_profit": 5049916.808960008,
+      "rel_share": 1.0063524586117383,
+      "growth_pct": -70.29048641067595,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Coffee - Dark Roast",
+      "sku_units": 192624,
+      "sku_profit": 2828587.711488007,
+      "rel_share": 0.9979991134852432,
+      "growth_pct": -69.657999784227,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Bread Foccacia Whole",
+      "sku_units": 192681,
+      "sku_profit": 5998800.227128875,
+      "rel_share": 0.9982944346781821,
+      "growth_pct": -70.92526456475538,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Peas - Frozen",
+      "sku_units": 193913,
+      "sku_profit": 4266124.422330387,
+      "rel_share": 1.007819990322119,
+      "growth_pct": -69.83822260569457,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Beef Wellington",
+      "sku_units": 190584,
+      "sku_profit": 1452138.3632447987,
+      "rel_share": 0.9923375781493843,
+      "growth_pct": -70.76649228297914,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Bread - English Muffin",
+      "sku_units": 193908,
+      "sku_profit": 2290574.6360927895,
+      "rel_share": 1.0079234030608974,
+      "growth_pct": -70.96650145274313,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Nut - Chestnuts, Whole",
+      "sku_units": 191515,
+      "sku_profit": 213928.79965839995,
+      "rel_share": 0.9922533029068359,
+      "growth_pct": -72.376292624562,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Ezy Change Mophandle",
+      "sku_units": 194726,
+      "sku_profit": 2331287.5442128135,
+      "rel_share": 1.0103323430250717,
+      "growth_pct": -72.67902853218456,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Beef - Inside Round",
+      "sku_units": 188671,
+      "sku_profit": 3348455.408303953,
+      "rel_share": 0.9804524784732399,
+      "growth_pct": -70.483001381277,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Scampi Tail",
+      "sku_units": 192663,
+      "sku_profit": 3363767.6439552116,
+      "rel_share": 0.9996285046898689,
+      "growth_pct": -70.39230358097274,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Cream Of Tartar",
+      "sku_units": 196214,
+      "sku_profit": 2618125.995892803,
+      "rel_share": 1.0196506225712922,
+      "growth_pct": -70.07197335911484,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Apricots Fresh",
+      "sku_units": 191081,
+      "sku_profit": 3574713.259400812,
+      "rel_share": 0.9914203261894854,
+      "growth_pct": -68.66241185396768,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Cup - 6oz, Foam",
+      "sku_units": 189859,
+      "sku_profit": 3759630.376735986,
+      "rel_share": 0.9866260692446155,
+      "growth_pct": -71.7173023055376,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Grouper - Fresh",
+      "sku_units": 193452,
+      "sku_profit": 1777611.0016224007,
+      "rel_share": 1.0054240446375158,
+      "growth_pct": -71.84427512785722,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Wine - Redchard Merritt",
+      "sku_units": 195790,
+      "sku_profit": 2710268.516030405,
+      "rel_share": 1.015852887857188,
+      "growth_pct": -70.15025547761323,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Puree - Mocha",
+      "sku_units": 190404,
+      "sku_profit": 4011466.50592322,
+      "rel_share": 0.9879077238855919,
+      "growth_pct": -68.84120366174204,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Beef - Rib Eye Aaa",
+      "sku_units": 189248,
+      "sku_profit": 3265392.359884809,
+      "rel_share": 0.9853812596525138,
+      "growth_pct": -72.51903372314985,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Raspberries - Fresh",
+      "sku_units": 190251,
+      "sku_profit": 3041218.1488344143,
+      "rel_share": 0.988787554102992,
+      "growth_pct": -70.44903714801922,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Pork - Inside",
+      "sku_units": 194557,
+      "sku_profit": 1167108.0560103978,
+      "rel_share": 1.0111670380897646,
+      "growth_pct": -71.27034989999785,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Phyllo Dough",
+      "sku_units": 193881,
+      "sku_profit": 3025881.8172072023,
+      "rel_share": 1.0076536773895652,
+      "growth_pct": -69.46468432801247,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Cheese - Bocconcini",
+      "sku_units": 194045,
+      "sku_profit": 4125790.0542551987,
+      "rel_share": 1.0083791424508262,
+      "growth_pct": -71.19837394966787,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Peas - Pigeon, Dry",
+      "sku_units": 192261,
+      "sku_profit": 4193903.283216013,
+      "rel_share": 0.996118383782843,
+      "growth_pct": -72.1528929225936,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Potatoes - Idaho 100 Count",
+      "sku_units": 192264,
+      "sku_profit": 533825.2698624012,
+      "rel_share": 0.996133927003524,
+      "growth_pct": -69.21152537909543,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Beef - Ground Medium",
+      "sku_units": 192247,
+      "sku_profit": 3705147.843338415,
+      "rel_share": 0.997470096184079,
+      "growth_pct": -71.96303377947737,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Beans - Kidney, Red Dry",
+      "sku_units": 190484,
+      "sku_profit": 1381646.3857279958,
+      "rel_share": 0.9912622821034635,
+      "growth_pct": -70.01728876673464,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Cake - Cake Sheet Macaroon",
+      "sku_units": 192482,
+      "sku_profit": 1860515.148134404,
+      "rel_share": 0.9972634010396761,
+      "growth_pct": -69.5831255826053,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Bread - Multigrain",
+      "sku_units": 190796,
+      "sku_profit": 4421896.241280017,
+      "rel_share": 0.9932517554806246,
+      "growth_pct": -72.45511491002033,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Sunflower Seed Raw",
+      "sku_units": 192542,
+      "sku_profit": 3237296.290001601,
+      "rel_share": 1.000568614732495,
+      "growth_pct": -70.7841942643283,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Mangoes",
+      "sku_units": 193069,
+      "sku_profit": 3246029.4097287813,
+      "rel_share": 1.0034334867260122,
+      "growth_pct": -69.96559139784947,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Cheese - Parmesan Grated",
+      "sku_units": 192737,
+      "sku_profit": 608557.2315647993,
+      "rel_share": 1.0017079900507664,
+      "growth_pct": -70.16965832994588,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Nantucket - Pomegranate Pear",
+      "sku_units": 192882,
+      "sku_profit": 1301464.1667551948,
+      "rel_share": 1.0007647822445995,
+      "growth_pct": -71.28408846897145,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Mustard Prepared",
+      "sku_units": 189879,
+      "sku_profit": 2003057.416046396,
+      "rel_share": 0.9869808767549567,
+      "growth_pct": -70.13671410984644,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Muffin Batt - Choc Chk",
+      "sku_units": 191007,
+      "sku_profit": 1273809.3684552007,
+      "rel_share": 0.9915146693643698,
+      "growth_pct": -69.32798261756425,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Rosemary - Dry",
+      "sku_units": 193395,
+      "sku_profit": 1561131.3779159964,
+      "rel_share": 1.0067817105766128,
+      "growth_pct": -73.49077521650003,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Ice Cream Bar - Hageen Daz To",
+      "sku_units": 194054,
+      "sku_profit": 1711327.2819055915,
+      "rel_share": 1.005408048676517,
+      "growth_pct": -70.35419487269074,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Water - Mineral, Natural",
+      "sku_units": 191350,
+      "sku_profit": 552581.5337071994,
+      "rel_share": 0.9946270560044079,
+      "growth_pct": -70.43851513125257,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Veal - Osso Bucco",
+      "sku_units": 191559,
+      "sku_profit": 5212881.911399996,
+      "rel_share": 0.99722380462962,
+      "growth_pct": -70.23539819190023,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Puree - Passion Fruit",
+      "sku_units": 193038,
+      "sku_profit": 6564778.224422401,
+      "rel_share": 1.002102306608352,
+      "growth_pct": -72.32722914870803,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Bandage - Fexible 1x3",
+      "sku_units": 191961,
+      "sku_profit": 284847.847428001,
+      "rel_share": 0.9993165487421969,
+      "growth_pct": -68.8962404697222,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Garlic - Primerba, Paste",
+      "sku_units": 193036,
+      "sku_profit": 3335511.380339206,
+      "rel_share": 1.0020919241727009,
+      "growth_pct": -70.18300653594771,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Oil - Shortening,liqud, Fry",
+      "sku_units": 191786,
+      "sku_profit": 645520.4290239938,
+      "rel_share": 0.9936573738416856,
+      "growth_pct": -70.62288291009516,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Wine - Magnotta, Merlot Sr Vqa",
+      "sku_units": 194445,
+      "sku_profit": 1388869.585898399,
+      "rel_share": 1.0104577925421985,
+      "growth_pct": -70.15420651961742,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Foam Dinner Plate",
+      "sku_units": 191515,
+      "sku_profit": 1693931.8905919956,
+      "rel_share": 0.9954847171710697,
+      "growth_pct": -72.4442171216674,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Fish - Scallops, Cold Smoked",
+      "sku_units": 193015,
+      "sku_profit": 2616942.042544006,
+      "rel_share": 1.004995370264573,
+      "growth_pct": -70.44216284269248,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Vinegar - Sherry",
+      "sku_units": 190947,
+      "sku_profit": 574686.2302920009,
+      "rel_share": 0.9925322835791673,
+      "growth_pct": -73.06218428845149,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Beef - Ground, Extra Lean, Fresh",
+      "sku_units": 191764,
+      "sku_profit": 1700764.999887996,
+      "rel_share": 0.9979232915378119,
+      "growth_pct": -70.35500529374904,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Bread - French Baquette",
+      "sku_units": 191651,
+      "sku_profit": 487209.02233440074,
+      "rel_share": 0.9960637449022214,
+      "growth_pct": -70.76261108348288,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Pail With Metal Handle 16l White",
+      "sku_units": 191186,
+      "sku_profit": 4395064.1750943735,
+      "rel_share": 0.9936470101010487,
+      "growth_pct": -70.801133436373,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Cinnamon Buns Sticky",
+      "sku_units": 193266,
+      "sku_profit": 439728.91114079696,
+      "rel_share": 1.0057395697959302,
+      "growth_pct": -68.57800704022671,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Apricots - Dried",
+      "sku_units": 195827,
+      "sku_profit": 3149687.067275998,
+      "rel_share": 1.0164881938589267,
+      "growth_pct": -71.56030666234749,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Mussels - Cultivated",
+      "sku_units": 195462,
+      "sku_profit": 610789.6023552013,
+      "rel_share": 1.0158705757135522,
+      "growth_pct": -69.4109100232901,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Vaccum Bag 10x13",
+      "sku_units": 191985,
+      "sku_profit": 2902067.2573247934,
+      "rel_share": 0.9977996361357518,
+      "growth_pct": -71.06980338284536,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Juice - Apple Cider",
+      "sku_units": 193046,
+      "sku_profit": 3906480.358396801,
+      "rel_share": 1.0001855265277029,
+      "growth_pct": -70.21239929343845,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Onions - Cippolini",
+      "sku_units": 190799,
+      "sku_profit": 423066.1491536001,
+      "rel_share": 0.9885436542376387,
+      "growth_pct": -69.43811360448808,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Butter - Unsalted",
+      "sku_units": 190661,
+      "sku_profit": 4995502.981079996,
+      "rel_share": 0.9897627818370217,
+      "growth_pct": -69.19962835147332,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Pasta - Penne, Rigate, Dry",
+      "sku_units": 191801,
+      "sku_profit": 623292.556464008,
+      "rel_share": 0.9956363122752334,
+      "growth_pct": -69.08549571869432,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Cumin - Whole",
+      "sku_units": 190293,
+      "sku_profit": 2468029.3441992044,
+      "rel_share": 0.9888814045937544,
+      "growth_pct": -71.57779958565041,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Sauce - Rosee",
+      "sku_units": 191331,
+      "sku_profit": 1339395.6514992001,
+      "rel_share": 0.9944006155766832,
+      "growth_pct": -71.69541784809853,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Placemat - Scallop, White",
+      "sku_units": 192554,
+      "sku_profit": 4482347.304791979,
+      "rel_share": 0.9995897571807862,
+      "growth_pct": -71.10218264741015,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Wonton Wrappers",
+      "sku_units": 194864,
+      "sku_profit": 2679179.919423993,
+      "rel_share": 1.0096047182603851,
+      "growth_pct": -72.96278148234944,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Muffin Chocolate Individual Wrap",
+      "sku_units": 192796,
+      "sku_profit": 934921.3451584,
+      "rel_share": 1.0007550430902055,
+      "growth_pct": -70.28316270964932,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Crab - Dungeness, Whole",
+      "sku_units": 190584,
+      "sku_profit": 57899.91682560023,
+      "rel_share": 0.9923375781493843,
+      "growth_pct": -71.78878089177527,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Grenadine",
+      "sku_units": 194128,
+      "sku_profit": 4540989.443456003,
+      "rel_share": 1.0105975847918338,
+      "growth_pct": -71.0350171103889,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Jolt Cola - Electric Blue",
+      "sku_units": 194746,
+      "sku_profit": 1995986.1645152005,
+      "rel_share": 1.0109689066543899,
+      "growth_pct": -69.24281178338332,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Sprouts - Baby Pea Tendrils",
+      "sku_units": 193029,
+      "sku_profit": 2008707.1745015946,
+      "rel_share": 1.0019644868807405,
+      "growth_pct": -70.72857764245325,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Gatorade - Xfactor Berry",
+      "sku_units": 193101,
+      "sku_profit": 2727858.1871135943,
+      "rel_share": 1.0024293533313615,
+      "growth_pct": -71.05919467951314,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Lamb - Whole, Fresh",
+      "sku_units": 191843,
+      "sku_profit": 1093183.5433160025,
+      "rel_share": 0.9958082622645401,
+      "growth_pct": -71.75902172054045,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Muffin Mix - Blueberry",
+      "sku_units": 192322,
+      "sku_profit": 2907139.8380639968,
+      "rel_share": 1.0011958537786154,
+      "growth_pct": -68.54960495502397,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Oranges - Navel, 72",
+      "sku_units": 188272,
+      "sku_profit": 401881.5654783997,
+      "rel_share": 0.9773609624517849,
+      "growth_pct": -71.21977264132055,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Pepper - White, Ground",
+      "sku_units": 194884,
+      "sku_profit": 1544069.5778080025,
+      "rel_share": 1.011152123178713,
+      "growth_pct": -72.12412716494737,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Kellogs Special K Cereal",
+      "sku_units": 193352,
+      "sku_profit": 1929165.768991997,
+      "rel_share": 1.0067500703644574,
+      "growth_pct": -71.27712404188708,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Muffin Batt - Blueberry Passion",
+      "sku_units": 193120,
+      "sku_profit": 215869.93346560062,
+      "rel_share": 1.0024832228538594,
+      "growth_pct": -70.02352534910324,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Meldea Green Tea Liquor",
+      "sku_units": 190584,
+      "sku_profit": 620855.9432639995,
+      "rel_share": 0.9892731131989445,
+      "growth_pct": -71.35698924731183,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Bread Crumbs - Panko",
+      "sku_units": 192074,
+      "sku_profit": 2889366.4630576028,
+      "rel_share": 0.9995365047601932,
+      "growth_pct": -68.82323199015147,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Sauce - Hollandaise",
+      "sku_units": 190896,
+      "sku_profit": 5073950.768639997,
+      "rel_share": 0.9934062945151444,
+      "growth_pct": -70.95985811921447,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Beer - Alexander Kieths, Pale Ale",
+      "sku_units": 193163,
+      "sku_profit": 4164891.1193720177,
+      "rel_share": 1.00520356669301,
+      "growth_pct": -69.91276867464664,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Pepper - Black, Whole",
+      "sku_units": 193009,
+      "sku_profit": 1938430.9531319905,
+      "rel_share": 1.00440216399544,
+      "growth_pct": -72.31659148302433,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Wine - Chardonnay South",
+      "sku_units": 191282,
+      "sku_profit": 1208493.5582495993,
+      "rel_share": 0.9910461127672787,
+      "growth_pct": -68.8685069230091,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Bouq All Italian - Primerba",
+      "sku_units": 195749,
+      "sku_profit": 2115360.9303847966,
+      "rel_share": 1.0161756981334158,
+      "growth_pct": -71.09451051762814,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Duck - Breast",
+      "sku_units": 194907,
+      "sku_profit": 1987431.2603256032,
+      "rel_share": 1.0117595148963192,
+      "growth_pct": -70.47443376801648,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Wine - Fume Blanc Fetzer",
+      "sku_units": 192853,
+      "sku_profit": 2300315.388380005,
+      "rel_share": 1.0024395695407269,
+      "growth_pct": -70.89114022068787,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Wine - Charddonnay Errazuriz",
+      "sku_units": 189230,
+      "sku_profit": 474514.61653440015,
+      "rel_share": 0.9847365744232501,
+      "growth_pct": -71.49156184251757,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "V8 - Berry Blend",
+      "sku_units": 195587,
+      "sku_profit": 2915178.789880003,
+      "rel_share": 1.0133506344445047,
+      "growth_pct": -71.23355192662123,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Tahini Paste",
+      "sku_units": 192694,
+      "sku_profit": 5311673.528694488,
+      "rel_share": 0.999789347631406,
+      "growth_pct": -69.15100874534592,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Pasta - Cheese / Spinach Bauletti",
+      "sku_units": 193581,
+      "sku_profit": 1987348.6677672039,
+      "rel_share": 1.0048297786076736,
+      "growth_pct": -71.59443711989113,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Juice - Cranberry, 341 Ml",
+      "sku_units": 193740,
+      "sku_profit": 664331.2708895998,
+      "rel_share": 1.005701634194836,
+      "growth_pct": -71.47514436087022,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Cheese Cloth No 100",
+      "sku_units": 194070,
+      "sku_profit": 208046.86031040075,
+      "rel_share": 1.0087654703881654,
+      "growth_pct": -70.01775653813272,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Carbonated Water - Blackcherry",
+      "sku_units": 191538,
+      "sku_profit": 1186829.8921919973,
+      "rel_share": 0.9954764523591407,
+      "growth_pct": -69.96961656966792,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Mussels - Frozen",
+      "sku_units": 193144,
+      "sku_profit": 531674.290169601,
+      "rel_share": 1.0025614226571848,
+      "growth_pct": -73.08923313276149,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Sugar - Fine",
+      "sku_units": 194386,
+      "sku_profit": 1167190.4689360003,
+      "rel_share": 1.0115679530509851,
+      "growth_pct": -69.40120020873195,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Halibut - Fletches",
+      "sku_units": 191434,
+      "sku_profit": 110434.9781567999,
+      "rel_share": 0.9937755932161713,
+      "growth_pct": -70.61499469271928,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Soup - Canadian Pea, Dry Mix",
+      "sku_units": 192895,
+      "sku_profit": 2720517.783010384,
+      "rel_share": 1.0025291601552508,
+      "growth_pct": -73.30949692635805,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Veal - Inside, Choice",
+      "sku_units": 191064,
+      "sku_profit": 2796980.3920319728,
+      "rel_share": 0.9918105555682983,
+      "growth_pct": -68.69332739222457,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Cheese - Camembert",
+      "sku_units": 191659,
+      "sku_profit": 1015788.5733295968,
+      "rel_share": 0.994899192258429,
+      "growth_pct": -72.67429449686206,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Kiwi",
+      "sku_units": 193055,
+      "sku_profit": 3082445.768949608,
+      "rel_share": 1.0032344834746798,
+      "growth_pct": -71.02440050483803,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Smoked Paprika",
+      "sku_units": 189930,
+      "sku_profit": 5833806.4723872,
+      "rel_share": 0.9869950296358341,
+      "growth_pct": -69.04682012392904,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Cheese - Taleggio D.o.p.",
+      "sku_units": 191916,
+      "sku_profit": 1914415.2807744076,
+      "rel_share": 0.9962777602080859,
+      "growth_pct": -70.02237136465325,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Zucchini - Yellow",
+      "sku_units": 192274,
+      "sku_profit": 6489721.704065655,
+      "rel_share": 0.9980454737397361,
+      "growth_pct": -71.04636954144961,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Ice Cream Bar - Oreo Cone",
+      "sku_units": 194193,
+      "sku_profit": 6347836.300308019,
+      "rel_share": 1.0105635977222123,
+      "growth_pct": -70.92929890546422,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Beef - Montreal Smoked Brisket",
+      "sku_units": 195620,
+      "sku_profit": 2600547.115638398,
+      "rel_share": 1.0135216098719955,
+      "growth_pct": -72.12583612040135,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Wine - Red, Harrow Estates, Cab",
+      "sku_units": 196070,
+      "sku_profit": 599342.2373184004,
+      "rel_share": 1.0189023085383984,
+      "growth_pct": -69.89795918367348,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Wine - Blue Nun Qualitatswein",
+      "sku_units": 194528,
+      "sku_profit": 1263360.917631987,
+      "rel_share": 1.0097921311894964,
+      "growth_pct": -69.83789129686963,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Wine - White Cab Sauv.on",
+      "sku_units": 194033,
+      "sku_profit": 5728163.711119214,
+      "rel_share": 1.006736725009417,
+      "growth_pct": -70.6710394616351,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Grapes - Red",
+      "sku_units": 192455,
+      "sku_profit": 238846.25850000026,
+      "rel_share": 1.0020795481401363,
+      "growth_pct": -70.11201856562681,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Ecolab - Solid Fusion",
+      "sku_units": 189995,
+      "sku_profit": 3710691.5895160087,
+      "rel_share": 0.9862157638743728,
+      "growth_pct": -72.59709311062925,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Bagel - Plain",
+      "sku_units": 191737,
+      "sku_profit": 1691505.8725600028,
+      "rel_share": 0.9963853314236083,
+      "growth_pct": -71.97175448126019,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Table Cloth - 53x69 Colour",
+      "sku_units": 193591,
+      "sku_profit": 1489276.0006359995,
+      "rel_share": 1.0030092116180835,
+      "growth_pct": -70.37141738790066,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Sauce - Demi Glace",
+      "sku_units": 190587,
+      "sku_profit": 127176.53857920005,
+      "rel_share": 0.98933445523016,
+      "growth_pct": -71.20344163930714,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Lettuce - California Mix",
+      "sku_units": 190102,
+      "sku_profit": 1044855.297620799,
+      "rel_share": 0.9868608910725398,
+      "growth_pct": -70.69273268168295,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Wine - Magnotta - Belpaese",
+      "sku_units": 189192,
+      "sku_profit": 1390118.1235392035,
+      "rel_share": 0.981619283719685,
+      "growth_pct": -71.58426892521831,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Spoon - Soup, Plastic",
+      "sku_units": 191016,
+      "sku_profit": 1129902.0600960008,
+      "rel_share": 0.9927634726468566,
+      "growth_pct": -69.17101885456316,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Appetizer - Mini Egg Roll, Shrimp",
+      "sku_units": 194300,
+      "sku_profit": 337817.00341120095,
+      "rel_share": 1.0116861406751112,
+      "growth_pct": -72.58538496702148,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Pork - Kidney",
+      "sku_units": 192050,
+      "sku_profit": 2849487.4495664076,
+      "rel_share": 0.998011875120107,
+      "growth_pct": -71.82974137931033,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Dc - Frozen Momji",
+      "sku_units": 194990,
+      "sku_profit": 1148202.303603196,
+      "rel_share": 1.0135475811356127,
+      "growth_pct": -69.08600423919327,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Campari",
+      "sku_units": 191228,
+      "sku_profit": 889534.1983519996,
+      "rel_share": 0.9907663347950207,
+      "growth_pct": -70.67177000195724,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Liners - Baking Cups",
+      "sku_units": 188908,
+      "sku_profit": 3117289.445616007,
+      "rel_share": 0.9806625769888342,
+      "growth_pct": -71.26449330742189,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Squid U5 - Thailand",
+      "sku_units": 192529,
+      "sku_profit": 1579553.4129680023,
+      "rel_share": 0.9994153501078639,
+      "growth_pct": -72.51728640849441,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Sausage - Liver",
+      "sku_units": 193971,
+      "sku_profit": 2285484.922392002,
+      "rel_share": 1.0099730951770045,
+      "growth_pct": -71.23486473021855,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Water - Aquafina Vitamin",
+      "sku_units": 193832,
+      "sku_profit": 3208008.732710395,
+      "rel_share": 1.006132655824087,
+      "growth_pct": -71.07303838841298,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Skirt - 29 Foot",
+      "sku_units": 193191,
+      "sku_profit": 1097499.5558400052,
+      "rel_share": 1.0028517828622614,
+      "growth_pct": -72.08734773566488,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Isomalt",
+      "sku_units": 194732,
+      "sku_profit": 2936555.4239999885,
+      "rel_share": 1.0137419067918247,
+      "growth_pct": -71.087765843639,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Lemonade - Natural, 591 Ml",
+      "sku_units": 192157,
+      "sku_profit": 1977569.0694511998,
+      "rel_share": 0.9974381564715274,
+      "growth_pct": -72.85098470120869,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Chestnuts - Whole,canned",
+      "sku_units": 194676,
+      "sku_profit": 4352218.238064001,
+      "rel_share": 1.0105136453486008,
+      "growth_pct": -72.13948190026159,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Tray - 16in Rnd Blk",
+      "sku_units": 190098,
+      "sku_profit": 1519900.8887664014,
+      "rel_share": 0.9868401262012376,
+      "growth_pct": -70.55981749457628,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Bread - Roll, Soft White Round",
+      "sku_units": 192651,
+      "sku_profit": 5025465.969004809,
+      "rel_share": 1.0000933053098646,
+      "growth_pct": -71.56894573945415,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Carbonated Water - Cherry",
+      "sku_units": 192657,
+      "sku_profit": 631637.6620175994,
+      "rel_share": 1.0011662266337644,
+      "growth_pct": -73.04046779675329,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Cassis",
+      "sku_units": 191581,
+      "sku_profit": 4359249.0299871955,
+      "rel_share": 0.9973383329143879,
+      "growth_pct": -72.09931595809161,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Pork - Hock And Feet Attached",
+      "sku_units": 192678,
+      "sku_profit": 4453325.145407982,
+      "rel_share": 1.0001425350761146,
+      "growth_pct": -71.74157900329402,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Bandage - Flexible Neon",
+      "sku_units": 192356,
+      "sku_profit": 3641378.2435871908,
+      "rel_share": 0.9980356407204518,
+      "growth_pct": -71.52108566881796,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Ketchup - Tomato",
+      "sku_units": 193682,
+      "sku_profit": 4520284.469616004,
+      "rel_share": 1.0054005570048736,
+      "growth_pct": -70.57339157725094,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Initation Crab Meat",
+      "sku_units": 192005,
+      "sku_profit": 965435.204883201,
+      "rel_share": 0.9979035817185979,
+      "growth_pct": -70.50004314436103,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Liners - Banana, Paper",
+      "sku_units": 192017,
+      "sku_profit": 2498340.1359752,
+      "rel_share": 0.9948542018341221,
+      "growth_pct": -70.10143573926455,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Pepsi - Diet, 355 Ml",
+      "sku_units": 194536,
+      "sku_profit": 4646683.386931202,
+      "rel_share": 1.0109306854379856,
+      "growth_pct": -70.75586139967798,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Seedlings - Mix, Organic",
+      "sku_units": 191833,
+      "sku_profit": 45366.33641119982,
+      "rel_share": 0.9982823615776323,
+      "growth_pct": -70.97413366070083,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Cocoa Butter",
+      "sku_units": 192936,
+      "sku_profit": 2750151.0220799944,
+      "rel_share": 1.0040222783011372,
+      "growth_pct": -71.75184499883026,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Beans - Wax",
+      "sku_units": 191116,
+      "sku_profit": 2103236.7182751945,
+      "rel_share": 0.9920345900082351,
+      "growth_pct": -71.2428553010443,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Sardines",
+      "sku_units": 193615,
+      "sku_profit": 2197369.204852002,
+      "rel_share": 1.0079269934242916,
+      "growth_pct": -69.30523542970036,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Bread - Rye",
+      "sku_units": 193498,
+      "sku_profit": 2922432.53214237,
+      "rel_share": 1.0069468777559059,
+      "growth_pct": -71.59324106012312,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Bread - Hot Dog Buns",
+      "sku_units": 194112,
+      "sku_profit": 2740474.6958975894,
+      "rel_share": 1.0057085509430161,
+      "growth_pct": -69.9558926935288,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Muffin - Zero Transfat",
+      "sku_units": 187817,
+      "sku_profit": 2248595.2234487915,
+      "rel_share": 0.9761373766706175,
+      "growth_pct": -70.39143230146261,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Veal - Sweetbread",
+      "sku_units": 189995,
+      "sku_profit": 1833229.798932795,
+      "rel_share": 0.9887175683429975,
+      "growth_pct": -69.18351960262551,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Coffee - Irish Cream",
+      "sku_units": 191328,
+      "sku_profit": 217199.4607487999,
+      "rel_share": 0.9962114561147074,
+      "growth_pct": -71.44014324693042,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Shrimp - 31/40",
+      "sku_units": 191156,
+      "sku_profit": 6543368.495424001,
+      "rel_share": 0.9947593120564964,
+      "growth_pct": -71.5962544511364,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Oregano - Dry, Rubbed",
+      "sku_units": 192256,
+      "sku_profit": 4499533.08300801,
+      "rel_share": 0.9979982109206275,
+      "growth_pct": -71.68935574851763,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Sprouts - Alfalfa",
+      "sku_units": 190023,
+      "sku_profit": 4641421.823824796,
+      "rel_share": 0.987602574458546,
+      "growth_pct": -69.72694374383155,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Appetizer - Mushroom Tart",
+      "sku_units": 195320,
+      "sku_profit": 2597470.9242559997,
+      "rel_share": 1.011967287803896,
+      "growth_pct": -69.38465163100516,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Cheese - Brie, Triple Creme",
+      "sku_units": 193186,
+      "sku_profit": 2372790.3674959885,
+      "rel_share": 1.0041704857134441,
+      "growth_pct": -70.11523852443186,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Lamb - Ground",
+      "sku_units": 194259,
+      "sku_profit": 3372516.866054347,
+      "rel_share": 1.0096182489053571,
+      "growth_pct": -70.4226870821652,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Soup - Campbells, Beef Barley",
+      "sku_units": 194106,
+      "sku_profit": 2292389.0484192017,
+      "rel_share": 1.0088230651965844,
+      "growth_pct": -71.31488476720004,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Crush - Cream Soda",
+      "sku_units": 193513,
+      "sku_profit": 3204840.024637605,
+      "rel_share": 1.0045681350754878,
+      "growth_pct": -68.70921674173348,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Lettuce - Frisee",
+      "sku_units": 191572,
+      "sku_profit": 3114668.409567996,
+      "rel_share": 0.9957810001195528,
+      "growth_pct": -70.28635180364448,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Vanilla Beans",
+      "sku_units": 193200,
+      "sku_profit": 3443536.2814079854,
+      "rel_share": 1.000983411855994,
+      "growth_pct": -70.89085671609944,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Juice - Orange",
+      "sku_units": 191149,
+      "sku_profit": 1559189.8426999985,
+      "rel_share": 0.9952794343999322,
+      "growth_pct": -69.04160574239,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Lamb - Pieces, Diced",
+      "sku_units": 194826,
+      "sku_profit": 2028280.6091952042,
+      "rel_share": 1.011384204080434,
+      "growth_pct": -71.93845110423467,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Soup - Campbells Tomato Ravioli",
+      "sku_units": 190827,
+      "sku_profit": 3274925.348906398,
+      "rel_share": 0.9917811868889607,
+      "growth_pct": -69.9135194307608,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Clam Nectar",
+      "sku_units": 196090,
+      "sku_profit": 4578900.6166224005,
+      "rel_share": 1.019006241042967,
+      "growth_pct": -70.95495098579138,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Lime Cordial - Roses",
+      "sku_units": 190142,
+      "sku_profit": 1208401.1557088029,
+      "rel_share": 0.9882210506764806,
+      "growth_pct": -72.28735831098035,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Longos - Grilled Salmon With Bbq",
+      "sku_units": 191667,
+      "sku_profit": 539374.6236503997,
+      "rel_share": 0.9961469013684983,
+      "growth_pct": -71.82942996022979,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Rice - Jasmine Sented",
+      "sku_units": 191538,
+      "sku_profit": 1295121.469031989,
+      "rel_share": 0.9956042699397558,
+      "growth_pct": -69.0703359944614,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Island Oasis - Mango Daiquiri",
+      "sku_units": 191697,
+      "sku_profit": 2537468.5279319934,
+      "rel_share": 0.9979422093249822,
+      "growth_pct": -72.09096651926721,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Wine - Wyndham Estate Bin 777",
+      "sku_units": 193693,
+      "sku_profit": 2792369.794258401,
+      "rel_share": 1.0054576578512457,
+      "growth_pct": -71.62451320237942,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Durian Fruit",
+      "sku_units": 191672,
+      "sku_profit": 1472027.9264255967,
+      "rel_share": 0.9963007947660145,
+      "growth_pct": -71.41126065694378,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Mayonnaise - Individual Pkg",
+      "sku_units": 192480,
+      "sku_profit": 2299182.441215999,
+      "rel_share": 1.0020183750964937,
+      "growth_pct": -71.33952368669934,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Cornflakes",
+      "sku_units": 191845,
+      "sku_profit": 3200841.2928175945,
+      "rel_share": 0.995864715660722,
+      "growth_pct": -68.72458660883709,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Berry Brulee",
+      "sku_units": 192786,
+      "sku_profit": 2371876.535064009,
+      "rel_share": 1.0020913071275974,
+      "growth_pct": -71.8681130581766,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Pork - Loin, Center Cut",
+      "sku_units": 190348,
+      "sku_profit": 2556896.4504128005,
+      "rel_share": 0.989418713646862,
+      "growth_pct": -70.32289009527547,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Baking Powder",
+      "sku_units": 194888,
+      "sku_profit": 2994985.419404799,
+      "rel_share": 1.0116140834756113,
+      "growth_pct": -70.36020438326084,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Pail For Lid 1537",
+      "sku_units": 190812,
+      "sku_profit": 3308077.027171201,
+      "rel_share": 0.9933350487786377,
+      "growth_pct": -71.66094774790427,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Kellogs All Bran Bars",
+      "sku_units": 193079,
+      "sku_profit": 1031599.8917455999,
+      "rel_share": 1.0047664379488808,
+      "growth_pct": -71.03065247805995,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Pop Shoppe Cream Soda",
+      "sku_units": 194035,
+      "sku_profit": 4516353.675256808,
+      "rel_share": 1.0067471019733871,
+      "growth_pct": -72.98443833084822,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Cheese - Victor Et Berthold",
+      "sku_units": 193539,
+      "sku_profit": 4379655.524927999,
+      "rel_share": 1.0046582460020355,
+      "growth_pct": -71.86677596099919,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Wine - Valpolicella Masi",
+      "sku_units": 192637,
+      "sku_profit": 1111411.995151999,
+      "rel_share": 1.0024663081285823,
+      "growth_pct": -72.32597623089984,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Olives - Kalamata",
+      "sku_units": 192211,
+      "sku_profit": 871312.3569639982,
+      "rel_share": 0.9977184567491622,
+      "growth_pct": -72.04698344901229,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Sword Pick Asst",
+      "sku_units": 192913,
+      "sku_profit": 1516051.359222406,
+      "rel_share": 1.001362360358414,
+      "growth_pct": -71.34562251769988,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Chips Potato Salt Vinegar 43g",
+      "sku_units": 194716,
+      "sku_profit": 1644600.9157280037,
+      "rel_share": 1.0088379193734562,
+      "growth_pct": -69.93387372013652,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Wine - Two Oceans Cabernet",
+      "sku_units": 191308,
+      "sku_profit": 219634.80511999992,
+      "rel_share": 0.9955503069268252,
+      "growth_pct": -71.34566790868988,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Langers - Ruby Red Grapfruit",
+      "sku_units": 191537,
+      "sku_profit": 2671577.5499560023,
+      "rel_share": 0.9923672865251632,
+      "growth_pct": -71.75676552664028,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Milk - 2%",
+      "sku_units": 190008,
+      "sku_profit": 3266105.199878402,
+      "rel_share": 0.9876514118488923,
+      "growth_pct": -71.7100802659493,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Sobe - Tropical Energy",
+      "sku_units": 191786,
+      "sku_profit": 804388.7307248018,
+      "rel_share": 0.9936573738416856,
+      "growth_pct": -72.11762171477811,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Cheese - Parmesan Cubes",
+      "sku_units": 191840,
+      "sku_profit": 5735294.517849596,
+      "rel_share": 0.9969205838221367,
+      "growth_pct": -70.80064829821718,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Anchovy Paste - 56 G Tube",
+      "sku_units": 192849,
+      "sku_profit": 1918193.4234791999,
+      "rel_share": 1.0035695378161464,
+      "growth_pct": -71.0320405436926,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Pasta - Angel Hair",
+      "sku_units": 193391,
+      "sku_profit": 2707593.2864639973,
+      "rel_share": 1.0038899800690282,
+      "growth_pct": -72.41423260754117,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Yogurt - French Vanilla",
+      "sku_units": 189865,
+      "sku_profit": 2554296.881000795,
+      "rel_share": 0.9837045315322893,
+      "growth_pct": -69.62134441521695,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Brandy - Bar",
+      "sku_units": 193473,
+      "sku_profit": 1397998.6079640007,
+      "rel_share": 1.0068167799153913,
+      "growth_pct": -70.09127986016702,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Dc Hikiage Hira Huba",
+      "sku_units": 191752,
+      "sku_profit": 700216.0268735988,
+      "rel_share": 0.9964632808020347,
+      "growth_pct": -70.14106247052267,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Wine - Gato Negro Cabernet",
+      "sku_units": 191552,
+      "sku_profit": 4369836.847532795,
+      "rel_share": 0.9956770411902605,
+      "growth_pct": -70.8280957106627,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Bread - Italian Roll With Herbs",
+      "sku_units": 193832,
+      "sku_profit": 2712062.4337280057,
+      "rel_share": 1.0072722612771705,
+      "growth_pct": -71.54857963965956,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Quiche Assorted",
+      "sku_units": 192365,
+      "sku_profit": 1572633.1973839975,
+      "rel_share": 1.0010508436237833,
+      "growth_pct": -71.56067627875042,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Pastry - Cheese Baked Scones",
+      "sku_units": 190242,
+      "sku_profit": 4193453.7667536293,
+      "rel_share": 0.9903677250369243,
+      "growth_pct": -70.75428346353311,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Wine - Red, Cooking",
+      "sku_units": 195136,
+      "sku_profit": 3529236.2236799947,
+      "rel_share": 1.0141762627131603,
+      "growth_pct": -69.55101864267486,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Onions - Vidalia",
+      "sku_units": 193241,
+      "sku_profit": 1229691.4484616006,
+      "rel_share": 1.0061721127647922,
+      "growth_pct": -72.38203860938623,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Sun - Dried Tomatoes",
+      "sku_units": 189087,
+      "sku_profit": 2064442.5098639894,
+      "rel_share": 0.9828641031549803,
+      "growth_pct": -71.77613998793207,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Crab - Imitation Flakes",
+      "sku_units": 192551,
+      "sku_profit": 3668765.4823503946,
+      "rel_share": 0.9995295518006082,
+      "growth_pct": -71.92153859246022,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Mustard - Seed",
+      "sku_units": 193890,
+      "sku_profit": 964148.9692991981,
+      "rel_share": 1.0065252241957199,
+      "growth_pct": -69.70834980454165,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Ecolab - Mikroklene 4/4 L",
+      "sku_units": 194269,
+      "sku_profit": 3237783.2040336505,
+      "rel_share": 1.0096702216967803,
+      "growth_pct": -72.87325479015556,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Curry Paste - Madras",
+      "sku_units": 191225,
+      "sku_profit": 4056039.2883399855,
+      "rel_share": 0.99567515311682,
+      "growth_pct": -68.15987301867243,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Cocktail Napkin Blue",
+      "sku_units": 188694,
+      "sku_profit": 306175.70562720095,
+      "rel_share": 0.9823090984541657,
+      "growth_pct": -70.24679660711062,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Shrimp - Baby, Warm Water",
+      "sku_units": 191911,
+      "sku_profit": 5894208.840024014,
+      "rel_share": 0.9943050080367271,
+      "growth_pct": -71.20176075900679,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Garbage Bags - Clear",
+      "sku_units": 189207,
+      "sku_profit": 218402.32240800277,
+      "rel_share": 0.9802953851295914,
+      "growth_pct": -72.30056016998262,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Ocean Spray - Kiwi Strawberry",
+      "sku_units": 193307,
+      "sku_profit": 373839.3426719993,
+      "rel_share": 1.0045440330322444,
+      "growth_pct": -71.77543022661442,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Pork - Bacon, Double Smoked",
+      "sku_units": 192825,
+      "sku_profit": 1161903.1781447958,
+      "rel_share": 1.0022940270397176,
+      "growth_pct": -69.94982836017957,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Vinegar - Tarragon",
+      "sku_units": 192788,
+      "sku_profit": 4008245.160355266,
+      "rel_share": 1.0032520990852907,
+      "growth_pct": -68.98972451058553,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Beets - Mini Golden",
+      "sku_units": 192047,
+      "sku_profit": 164063.1742792002,
+      "rel_share": 0.9999551634494753,
+      "growth_pct": -71.08501971376914,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Longos - Chicken Wings",
+      "sku_units": 197807,
+      "sku_profit": 2319240.6563184224,
+      "rel_share": 1.0267658707055347,
+      "growth_pct": -71.97416630441532,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Truffle Cups - Brown",
+      "sku_units": 193218,
+      "sku_profit": 3251224.510247994,
+      "rel_share": 1.0060523557846814,
+      "growth_pct": -71.37540032891889,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Vol Au Vents",
+      "sku_units": 192096,
+      "sku_profit": 1132180.5152831932,
+      "rel_share": 0.9971215209727178,
+      "growth_pct": -70.7323919333247,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Cookie Dough - Double",
+      "sku_units": 192754,
+      "sku_profit": 3582608.183324803,
+      "rel_share": 1.0005370317631561,
+      "growth_pct": -71.8571125715497,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Onion Powder",
+      "sku_units": 196136,
+      "sku_profit": 2932210.103999989,
+      "rel_share": 1.0181846994319033,
+      "growth_pct": -71.54707676877429,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Beef - Top Sirloin",
+      "sku_units": 192844,
+      "sku_profit": 154754.18191679983,
+      "rel_share": 1.002137995551481,
+      "growth_pct": -70.72229329748248,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Bread - Raisin Walnut Oval",
+      "sku_units": 192414,
+      "sku_profit": 5344633.358716792,
+      "rel_share": 1.0000292688878014,
+      "growth_pct": -71.83401007674483,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Cheese - Cambozola",
+      "sku_units": 191421,
+      "sku_profit": 1548075.6226944039,
+      "rel_share": 0.9965053999342578,
+      "growth_pct": -72.01822168295124,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Black Currants",
+      "sku_units": 195949,
+      "sku_profit": 2751429.115204804,
+      "rel_share": 1.0152261830733444,
+      "growth_pct": -71.6646866337356,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Garbag Bags - Black",
+      "sku_units": 192260,
+      "sku_profit": 4357891.14665599,
+      "rel_share": 0.9961132027092826,
+      "growth_pct": -72.28018845599466,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Bacardi Breezer - Tropical",
+      "sku_units": 188446,
+      "sku_profit": 3986772.776227191,
+      "rel_share": 0.981018052334964,
+      "growth_pct": -70.67208448317072,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Rum - Mount Gay Eclipes",
+      "sku_units": 190569,
+      "sku_profit": 3270347.5881600087,
+      "rel_share": 0.9917046147612132,
+      "growth_pct": -71.07588016619287,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Tea - Herbal Sweet Dreams",
+      "sku_units": 192743,
+      "sku_profit": 386337.49870000005,
+      "rel_share": 1.0017391737256203,
+      "growth_pct": -69.93472584856397,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Yeast Dry - Fermipan",
+      "sku_units": 189966,
+      "sku_profit": 3407803.8997295946,
+      "rel_share": 0.9891197601620595,
+      "growth_pct": -70.94835262689226,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Salsify, Organic",
+      "sku_units": 190994,
+      "sku_profit": 2128440.022294408,
+      "rel_share": 0.9942825100435356,
+      "growth_pct": -69.20548066103302,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Steam Pan - Half Size Deep",
+      "sku_units": 191187,
+      "sku_profit": 199658.25997199732,
+      "rel_share": 0.9949206333787345,
+      "growth_pct": -70.08443647828622,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Soupfoamcont12oz 112con",
+      "sku_units": 191007,
+      "sku_profit": 1774641.541413587,
+      "rel_share": 0.9925917950068539,
+      "growth_pct": -71.15298244113181,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Yoghurt Tubes",
+      "sku_units": 197573,
+      "sku_profit": 3062371.1848200047,
+      "rel_share": 1.0269738768537178,
+      "growth_pct": -69.09571701057743,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Corn Meal",
+      "sku_units": 192950,
+      "sku_profit": 2343845.9515600028,
+      "rel_share": 1.0028150105080778,
+      "growth_pct": -72.28045802812157,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Chips Potato All Dressed - 43g",
+      "sku_units": 193189,
+      "sku_profit": 5505050.236987989,
+      "rel_share": 1.0027950062218807,
+      "growth_pct": -70.93120252886685,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Cup - Translucent 7 Oz Clear",
+      "sku_units": 190622,
+      "sku_profit": 5093574.363627205,
+      "rel_share": 0.9923459408647332,
+      "growth_pct": -71.58744239382072,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Fenngreek Seed",
+      "sku_units": 192576,
+      "sku_profit": 642792.1367039995,
+      "rel_share": 1.000999738370028,
+      "growth_pct": -72.06484569595136,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Lentils - Red, Dry",
+      "sku_units": 193391,
+      "sku_profit": 2756245.073704794,
+      "rel_share": 1.0049805495514326,
+      "growth_pct": -69.01459932486186,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Beer - Original Organic Lager",
+      "sku_units": 193089,
+      "sku_profit": 2177132.9525976055,
+      "rel_share": 1.0053806753310166,
+      "growth_pct": -72.14714714714715,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Cattail Hearts",
+      "sku_units": 193231,
+      "sku_profit": 585613.6139616013,
+      "rel_share": 1.004275445947066,
+      "growth_pct": -70.51834217076075,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Blueberries",
+      "sku_units": 192762,
+      "sku_profit": 2428373.5210032007,
+      "rel_share": 1.000142164406391,
+      "growth_pct": -69.57373623024338,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Cheese - Mix",
+      "sku_units": 192781,
+      "sku_profit": 2540592.844221605,
+      "rel_share": 1.0018106081620899,
+      "growth_pct": -69.36690741102218,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Veal - Brisket, Provimi,bnls",
+      "sku_units": 192512,
+      "sku_profit": 5932138.020275224,
+      "rel_share": 1.000412715975642,
+      "growth_pct": -71.255653946614,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Wine - Vineland Estate Semi - Dry",
+      "sku_units": 189306,
+      "sku_profit": 3010710.341774408,
+      "rel_share": 0.9851320718584147,
+      "growth_pct": -69.80692036866772,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Cheese - Brie,danish",
+      "sku_units": 191035,
+      "sku_profit": 5383696.675635225,
+      "rel_share": 0.9941296385084056,
+      "growth_pct": -69.93747750989566,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Browning Caramel Glace",
+      "sku_units": 192674,
+      "sku_profit": 5387785.698884738,
+      "rel_share": 1.0001217720925861,
+      "growth_pct": -70.68972972972973,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Crackers - Trio",
+      "sku_units": 190672,
+      "sku_profit": 492587.28430079966,
+      "rel_share": 0.9911028483013978,
+      "growth_pct": -72.03608802377158,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Beer - Blue",
+      "sku_units": 190990,
+      "sku_profit": 760234.2615775999,
+      "rel_share": 0.9927557952771459,
+      "growth_pct": -71.49805233389819,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Cookies - Assorted",
+      "sku_units": 193373,
+      "sku_profit": 4044091.2791120005,
+      "rel_share": 1.0068594136941238,
+      "growth_pct": -72.03980743906915,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Beef - Short Loin",
+      "sku_units": 195738,
+      "sku_profit": 3855358.140921602,
+      "rel_share": 1.0155830867939644,
+      "growth_pct": -72.02092050209204,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Table Cloth 62x114 White",
+      "sku_units": 192080,
+      "sku_profit": 771629.5917119991,
+      "rel_share": 0.996603619692572,
+      "growth_pct": -70.27971283100062,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Chicken - Leg, Boneless",
+      "sku_units": 191551,
+      "sku_profit": 3950169.1225624043,
+      "rel_share": 0.9955440169879907,
+      "growth_pct": -71.3187940707752,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Cookie Chocolate Chip With",
+      "sku_units": 191914,
+      "sku_profit": 4223886.552971203,
+      "rel_share": 0.9987038785808996,
+      "growth_pct": -70.81256723823742,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Sole - Dover, Whole, Fresh",
+      "sku_units": 193743,
+      "sku_profit": 45451.67292000013,
+      "rel_share": 1.0082218365929492,
+      "growth_pct": -72.37195633921075,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Pie Filling - Cherry",
+      "sku_units": 189940,
+      "sku_profit": 458698.4547871988,
+      "rel_share": 0.9870469958881184,
+      "growth_pct": -69.6916531426817,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Pastry - Raisin Muffin - Mini",
+      "sku_units": 193218,
+      "sku_profit": 20175.44310719992,
+      "rel_share": 1.002991939485175,
+      "growth_pct": -71.08495503385812,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "General Purpose Trigger",
+      "sku_units": 193271,
+      "sku_profit": 3779650.4098720024,
+      "rel_share": 1.0046123111629366,
+      "growth_pct": -71.76748203864062,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Wine - Alsace Gewurztraminer",
+      "sku_units": 191280,
+      "sku_profit": 2810210.485190401,
+      "rel_share": 0.9928858723329036,
+      "growth_pct": -71.08385725670769,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Bread - Bistro White",
+      "sku_units": 191353,
+      "sku_profit": 3007207.473111195,
+      "rel_share": 0.994514955717814,
+      "growth_pct": -70.09277667329357,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Rabbit - Whole",
+      "sku_units": 189351,
+      "sku_profit": 3872747.5020599957,
+      "rel_share": 0.9829183964923421,
+      "growth_pct": -69.50866078048122,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Pants Custom Dry Clean",
+      "sku_units": 188963,
+      "sku_profit": 2991172.495000011,
+      "rel_share": 0.9820934585677009,
+      "growth_pct": -68.01856291376163,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Potatoes - Instant, Mashed",
+      "sku_units": 194463,
+      "sku_profit": 492788.99035439926,
+      "rel_share": 1.0106784938503879,
+      "growth_pct": -71.11700364600595,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Scallop - St. Jaques",
+      "sku_units": 194402,
+      "sku_profit": 3667827.093296024,
+      "rel_share": 1.0072110622755122,
+      "growth_pct": -70.38316243928764,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Creme De Banane - Marie",
+      "sku_units": 192410,
+      "sku_profit": 5432512.595953606,
+      "rel_share": 1.001653966917687,
+      "growth_pct": -71.7544046983449,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Beer - Labatt Blue",
+      "sku_units": 192621,
+      "sku_profit": 2023440.1565999652,
+      "rel_share": 1.0027523972852335,
+      "growth_pct": -71.14031479356557,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Bay Leaf",
+      "sku_units": 191571,
+      "sku_profit": 2767267.4685720056,
+      "rel_share": 0.9944423854874518,
+      "growth_pct": -71.22320681442702,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Rosemary - Primerba, Paste",
+      "sku_units": 193059,
+      "sku_profit": 4102171.2579599856,
+      "rel_share": 1.0016831435559572,
+      "growth_pct": -70.36240314331496,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Soup V8 Roasted Red Pepper",
+      "sku_units": 193991,
+      "sku_profit": 2563838.2432720093,
+      "rel_share": 1.0083548326174607,
+      "growth_pct": -69.62433386697077,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Wine - White, Mosel Gold",
+      "sku_units": 191238,
+      "sku_profit": 2039949.1958447977,
+      "rel_share": 0.9926678610058544,
+      "growth_pct": -70.59766576888546,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Bar Mix - Pina Colada, 355 Ml",
+      "sku_units": 193215,
+      "sku_profit": 2202079.8515256094,
+      "rel_share": 1.006036735309015,
+      "growth_pct": -71.16537947102731,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Mushrooms - Black, Dried",
+      "sku_units": 193785,
+      "sku_profit": 6190754.956617595,
+      "rel_share": 1.0070280198914343,
+      "growth_pct": -69.53600762845934,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Nut - Pistachio, Shelled",
+      "sku_units": 188651,
+      "sku_profit": 2769669.1541431993,
+      "rel_share": 0.9803485459686713,
+      "growth_pct": -70.46908551568414,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Pastry - Butterscotch Baked",
+      "sku_units": 194227,
+      "sku_profit": 4916624.502904803,
+      "rel_share": 1.0081830004475265,
+      "growth_pct": -72.80880041906758,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Jagermeister",
+      "sku_units": 193631,
+      "sku_profit": 1728097.4199367925,
+      "rel_share": 1.0051806987789027,
+      "growth_pct": -69.19802021727276,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Water - Spring Water 500ml",
+      "sku_units": 193962,
+      "sku_profit": 129179.81386079933,
+      "rel_share": 1.0099262337500046,
+      "growth_pct": -71.34680774673171,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Mushroom - Trumpet, Dry",
+      "sku_units": 192298,
+      "sku_profit": 407054.6312400013,
+      "rel_share": 0.9982608054174457,
+      "growth_pct": -71.39242177529376,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Artichokes - Jerusalem",
+      "sku_units": 192160,
+      "sku_profit": 2292236.0783488113,
+      "rel_share": 1.000543534699585,
+      "growth_pct": -69.28992790037142,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Beef Ground Medium",
+      "sku_units": 192392,
+      "sku_profit": 2543329.290624013,
+      "rel_share": 0.9997891209482304,
+      "growth_pct": -71.21145471341222,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Beans - Kidney, Canned",
+      "sku_units": 191253,
+      "sku_profit": 3241077.5693568066,
+      "rel_share": 0.9928359827897468,
+      "growth_pct": -71.29910033378279,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Cookie - Dough Variety",
+      "sku_units": 189626,
+      "sku_profit": 2447809.0656799935,
+      "rel_share": 0.9854152555663912,
+      "growth_pct": -72.2331954175936,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Soupcontfoam16oz 116con",
+      "sku_units": 191160,
+      "sku_profit": 5299013.576793606,
+      "rel_share": 0.9922629828270486,
+      "growth_pct": -70.26858491826646,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Sponge Cake Mix - Chocolate",
+      "sku_units": 190404,
+      "sku_profit": 1072517.9844095998,
+      "rel_share": 0.9864971301813079,
+      "growth_pct": -72.67293281933556,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Oil - Safflower",
+      "sku_units": 192736,
+      "sku_profit": 3241962.2400000305,
+      "rel_share": 1.0017027927716242,
+      "growth_pct": -71.2560706401766,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Barramundi",
+      "sku_units": 194004,
+      "sku_profit": 5663604.616723185,
+      "rel_share": 1.0099520617322328,
+      "growth_pct": -71.80141662944291,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Loquat",
+      "sku_units": 191428,
+      "sku_profit": 343447.54118719976,
+      "rel_share": 0.9937000744846136,
+      "growth_pct": -70.32739602369053,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Water - Green Tea Refresher",
+      "sku_units": 189773,
+      "sku_profit": 1210804.316224801,
+      "rel_share": 0.9875622995192277,
+      "growth_pct": -72.91175898510946,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Broom - Corn",
+      "sku_units": 192104,
+      "sku_profit": 2510813.9388287915,
+      "rel_share": 1.0002519524871412,
+      "growth_pct": -69.37247266736559,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Wine - Sogrape Mateus Rose",
+      "sku_units": 195328,
+      "sku_profit": 133743.87769599946,
+      "rel_share": 1.0139901954288595,
+      "growth_pct": -72.23748505756768,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Chinese Foods - Chicken",
+      "sku_units": 193759,
+      "sku_profit": 1468411.5413839992,
+      "rel_share": 1.003879631976219,
+      "growth_pct": -71.39791280929137,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Pecan Raisin - Tarts",
+      "sku_units": 192182,
+      "sku_profit": 2114435.597999998,
+      "rel_share": 0.9986978296502599,
+      "growth_pct": -70.11336085446564,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Table Cloth 120 Round White",
+      "sku_units": 192404,
+      "sku_profit": 627627.6586176003,
+      "rel_share": 0.9999772960963783,
+      "growth_pct": -71.49188230970448,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Macaroons - Two Bite Choc",
+      "sku_units": 192934,
+      "sku_profit": 647061.3607823988,
+      "rel_share": 1.0010345833078234,
+      "growth_pct": -70.97299763213347,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Soup Campbells - Italian Wedding",
+      "sku_units": 189203,
+      "sku_profit": 1360438.4714519987,
+      "rel_share": 0.9821501305593349,
+      "growth_pct": -72.451145589426,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Juice - V8 Splash",
+      "sku_units": 193209,
+      "sku_profit": 3252274.1280456013,
+      "rel_share": 1.005442946719557,
+      "growth_pct": -71.3384664064972,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Remy Red",
+      "sku_units": 190772,
+      "sku_profit": 3208645.9199840035,
+      "rel_share": 0.9933164612911596,
+      "growth_pct": -71.68185655835299,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Pasta - Detalini, White, Fresh",
+      "sku_units": 190937,
+      "sku_profit": 5509404.337527983,
+      "rel_share": 0.9911513003420015,
+      "growth_pct": -71.06745195821333,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Tomato - Tricolor Cherry",
+      "sku_units": 192999,
+      "sku_profit": 3054397.1586359954,
+      "rel_share": 1.0030696771860508,
+      "growth_pct": -69.32985242081642,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Tea - Decaf Lipton",
+      "sku_units": 195259,
+      "sku_profit": 5880682.090999999,
+      "rel_share": 1.0149458287345947,
+      "growth_pct": -70.28486510245516,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Tea - Earl Grey",
+      "sku_units": 189904,
+      "sku_profit": 1043041.0164351994,
+      "rel_share": 0.9882440122035243,
+      "growth_pct": -67.91195055898895,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Tart Shells - Sweet, 4",
+      "sku_units": 193189,
+      "sku_profit": 3518013.9576927945,
+      "rel_share": 1.0057093093646952,
+      "growth_pct": -71.45806286845297,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Turnip - White, Organic",
+      "sku_units": 191707,
+      "sku_profit": 1940860.8474456333,
+      "rel_share": 0.9963547925341906,
+      "growth_pct": -69.58699472759227,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Garlic - Peeled",
+      "sku_units": 192959,
+      "sku_profit": 522949.4582800004,
+      "rel_share": 1.0016922004001336,
+      "growth_pct": -71.3900814860247,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Veal - Slab Bacon",
+      "sku_units": 192306,
+      "sku_profit": 2630483.4916464044,
+      "rel_share": 0.9982577602223192,
+      "growth_pct": -71.71048416376567,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Chocolate - Semi Sweet, Calets",
+      "sku_units": 192090,
+      "sku_profit": 2383040.603582395,
+      "rel_share": 1.0001790569340303,
+      "growth_pct": -69.50138811771238,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Juice - Lime",
+      "sku_units": 192606,
+      "sku_profit": 3228386.9262,
+      "rel_share": 1.0010271464831242,
+      "growth_pct": -71.48919586021738,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Wine - Chablis 2003 Champs",
+      "sku_units": 191481,
+      "sku_profit": 2469922.7254295917,
+      "rel_share": 0.9934957189835141,
+      "growth_pct": -69.69250022347367,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Crackers Cheez It",
+      "sku_units": 191948,
+      "sku_profit": 310969.25840000086,
+      "rel_share": 0.9974818193468071,
+      "growth_pct": -71.67104336130149,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Soup - Campbells Bean Medley",
+      "sku_units": 192603,
+      "sku_profit": 2439412.807687193,
+      "rel_share": 0.9993171957707645,
+      "growth_pct": -70.11276169120976,
+      "bcg_quadrant": "Question Mark"
+    },
+    {
+      "product_name": "Pickerel - Fillets",
+      "sku_units": 193837,
+      "sku_profit": 1242680.9449039917,
+      "rel_share": 1.0072982444033127,
+      "growth_pct": -70.42821702081761,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Wine - Hardys Bankside Shiraz",
+      "sku_units": 190964,
+      "sku_profit": 2415956.652214395,
+      "rel_share": 0.991245596634152,
+      "growth_pct": -72.32259585503333,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Banana Turning",
+      "sku_units": 193970,
+      "sku_profit": 4799218.975782403,
+      "rel_share": 1.0069405216217637,
+      "growth_pct": -70.52917754848653,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Sherry - Dry",
+      "sku_units": 192008,
+      "sku_profit": 1055988.0002367995,
+      "rel_share": 0.9967553522480365,
+      "growth_pct": -71.57046921897606,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Water, Tap",
+      "sku_units": 193247,
+      "sku_profit": 987379.724145602,
+      "rel_share": 1.003142478080156,
+      "growth_pct": -70.74901445466492,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Cheese - Boursin, Garlic / Herbs",
+      "sku_units": 195447,
+      "sku_profit": 3987684.4314431883,
+      "rel_share": 1.0126252841460583,
+      "growth_pct": -69.76237239116828,
+      "bcg_quadrant": "Star"
+    },
+    {
+      "product_name": "Scallops - 10/20",
+      "sku_units": 194523,
+      "sku_profit": 1388741.4128447832,
+      "rel_share": 1.0109903305989263,
+      "growth_pct": -73.17970445385966,
+      "bcg_quadrant": "Cash Cow"
+    },
+    {
+      "product_name": "Bread - Italian Corn Meal Poly",
+      "sku_units": 191710,
+      "sku_profit": 2964927.20445279,
+      "rel_share": 0.9952083693360227,
+      "growth_pct": -71.1730724137196,
+      "bcg_quadrant": "Dog"
+    },
+    {
+      "product_name": "Hersey Shakes",
+      "sku_units": 196026,
+      "sku_profit": 941802.6636671987,
+      "rel_share": 1.01562512573749,
+      "growth_pct": -68.25543526098055,
+      "bcg_quadrant": "Star"
+    }
+  ]
+}
